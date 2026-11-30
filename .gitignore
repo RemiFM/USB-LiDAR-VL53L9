@@ -32,8 +32,12 @@ fp-info-cache
 # Exported BOM files
 *.xml
 *.csv
-# ...but keep the fabrication outputs
-!pcb/production/*.csv
+# ...but keep the fabrication outputs and the part tracking sheet
+!pcb/production/**/*.csv
+!pcb/part_replacements.csv
+
+# LibreOffice lock files
+.~lock.*#
 
 # Archived Backups (KiCad 6.0)
 **/*-backups/*.zip
