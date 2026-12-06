@@ -1,7 +1,9 @@
 # USB-C LiDAR Node (VL53L9)
-
 ![Status](https://img.shields.io/badge/status-Validated-brightgreen?style=for-the-badge)
 
+<a href="https://upstar.dev/r/RemiFM/USB-LiDAR-VL53L9"><picture><source media="(prefers-color-scheme: dark)" srcset="https://upstar.dev/badge/RemiFM/USB-LiDAR-VL53L9/rank-card-dark.svg"><img alt="Upstar" src="https://upstar.dev/badge/RemiFM/USB-LiDAR-VL53L9/rank-card.svg" width="250" height="55"></picture></a>
+<a href="https://upstar.dev/r/RemiFM/USB-LiDAR-VL53L9"><picture><source media="(prefers-color-scheme: dark)" srcset="https://upstar.dev/badge/RemiFM/USB-LiDAR-VL53L9/day/cpp-dark.svg"><img alt="Upstar: #5 Riser Of The Day in C &amp; C++, December 1, 2026" src="https://upstar.dev/badge/RemiFM/USB-LiDAR-VL53L9/day/cpp.svg" width="250" height="55"></picture></a>
+<a href="https://upstar.dev/r/RemiFM/USB-LiDAR-VL53L9"><picture><source media="(prefers-color-scheme: dark)" srcset="https://upstar.dev/badge/RemiFM/USB-LiDAR-VL53L9/spotted-card-dark.svg"><img alt="Upstar: Spotted early at 251 stars, November 2026, now 1k" src="https://upstar.dev/badge/RemiFM/USB-LiDAR-VL53L9/spotted-card.svg" width="250" height="55"></picture></a>
 <p align="center">
   <img src="doc/render.png" alt="PCB render" width="40%">
   <img src="doc/assembly.jpg" alt="Assembled USB-LiDAR-VL53L9 PCB" width="48%">
@@ -10,7 +12,7 @@
 A compact and low-cost USB device with integrated LiDAR sensor and IMU. This hardware node packages STMicroelectronics' VL53L9 advanced direct Time-of-Flight (dToF) matrix LiDAR with a 6-axis IMU into a plug-and-play USB-C device. Designed for mobile robotics, micro-UAVs, and academic SLAM research. The hardware is designed in KiCad 10.
 
 > [!NOTE]
-> **Want a ready-to-use device?** I'm exploring the possibility of offering fully assembled and tested units. Interested? Star the repository to stay updated!
+> **Want a ready-to-use device?** Assembled devices will be available for purchase soon. Star the repository to stay updated!
 
 ## Demo
 
