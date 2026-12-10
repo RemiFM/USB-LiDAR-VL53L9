@@ -46,3 +46,7 @@ fp-info-cache
 
 # Office/editor backups
 *.bkp
+
+# Python
+__pycache__/
+*.egg-info/

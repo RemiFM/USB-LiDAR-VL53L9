@@ -43,6 +43,7 @@ The board comes with a browser app (Chrome/Edge, no installation besides Node.js
 | [`firmware/tools/`](firmware/tools) | `stream_check.py`: command-line check of the USB stream (rates, CRC, saves frames). |
 | [`application/`](application) | Web app (TypeScript, Vite, Three.js): LiDAR and IMU visualization, recording, playback. See [`application/README.md`](application/README.md). |
 | [`application/wasm/`](application/wasm) | ST's LiDAR processing library and the build script compiling it to WebAssembly. |
+| [`host/python/`](host/python) | Python host library: packets, IMU, LiDAR point clouds (ST's library via WebAssembly), live or from recordings. See [`host/python/README.md`](host/python/README.md). |
 | [`doc/`](doc) | Datasheet, images and diagrams used in this README. |
 
 ## Getting Started
