@@ -1,0 +1,14 @@
+[project]
+name = "usb-lidar-vl53l9"
+version = "0.1.0"
+description = "Host library for the USB-C VL53L9 LiDAR & IMU board: packets, IMU, point clouds"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = ["pyserial>=3.5", "numpy>=1.24", "wasmtime>=20"]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["usb_lidar"]

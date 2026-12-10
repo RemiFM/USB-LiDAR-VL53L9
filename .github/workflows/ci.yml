@@ -41,3 +41,20 @@ jobs:
           python firmware/tools/make_test_vectors.py
           git diff --exit-code firmware/tools/testdata
       - run: python -m unittest discover -v firmware/tools
+
+  host-python:
+    name: Python host library (unit tests)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: host/python
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v7   # reference for the wasm parity test
+        with:
+          node-version: 22
+      - run: pip install -e .
+      - run: python -m unittest discover -v -s tests
