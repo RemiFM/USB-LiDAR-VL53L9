@@ -32,9 +32,8 @@ fp-info-cache
 # Exported BOM files
 *.xml
 *.csv
-# ...but keep the fabrication outputs and the part tracking sheet
+# ...but keep the fabrication outputs
 !pcb/production/**/*.csv
-!pcb/part_replacements.csv
 
 # LibreOffice lock files
 .~lock.*#
@@ -50,3 +49,6 @@ fp-info-cache
 
 # Office/editor backups
 *.bkp
+
+# Local archive of the v0.1 design files (not tracked)
+pcb/v0.1/

@@ -37,30 +37,15 @@ system_status_t mx_gpio_default_init(void)
 
   /*
     GPIO pin labels :
-    PA2   ---------> GPIO_OUT
-    */
-  /* Configure PA2 GPIO pin in output mode */
-  gpio_config.mode            = HAL_GPIO_MODE_OUTPUT;
-  gpio_config.speed           = HAL_GPIO_SPEED_FREQ_LOW;
-  gpio_config.pull            = HAL_GPIO_PULL_NO;
-  gpio_config.output_type     = HAL_GPIO_OUTPUT_OPENDRAIN;
-  gpio_config.init_state      = GPIO_OUT_INIT_STATE;
-  if (HAL_GPIO_Init(GPIO_OUT_PORT, GPIO_OUT_PIN, &gpio_config) != HAL_OK)
-  {
-    return SYSTEM_PERIPHERAL_ERROR;
-  }
-
-  /*
-    GPIO pin labels :
-    PA3   ---------> LIDAR_INTR
+    PA3   ---------> LIDAR_SYNC
     */
   /* Configure PA3 GPIO pin in output mode */
   gpio_config.mode            = HAL_GPIO_MODE_OUTPUT;
   gpio_config.speed           = HAL_GPIO_SPEED_FREQ_LOW;
   gpio_config.pull            = HAL_GPIO_PULL_NO;
   gpio_config.output_type     = HAL_GPIO_OUTPUT_OPENDRAIN;
-  gpio_config.init_state      = LIDAR_INTR_INIT_STATE;
-  if (HAL_GPIO_Init(LIDAR_INTR_PORT, LIDAR_INTR_PIN, &gpio_config) != HAL_OK)
+  gpio_config.init_state      = LIDAR_SYNC_INIT_STATE;
+  if (HAL_GPIO_Init(LIDAR_SYNC_PORT, LIDAR_SYNC_PIN, &gpio_config) != HAL_OK)
   {
     return SYSTEM_PERIPHERAL_ERROR;
   }
@@ -76,6 +61,18 @@ system_status_t mx_gpio_default_init(void)
   gpio_config.output_type     = HAL_GPIO_OUTPUT_PUSHPULL;
   gpio_config.init_state      = SPI_CSN_INIT_STATE;
   if (HAL_GPIO_Init(SPI_CSN_PORT, SPI_CSN_PIN, &gpio_config) != HAL_OK)
+  {
+    return SYSTEM_PERIPHERAL_ERROR;
+  }
+
+  /*
+    GPIO pin labels :
+    PA15   ---------> LIDAR_INTR
+    */
+  /* Configure PA15 GPIO pin in input mode */
+  gpio_config.mode            = HAL_GPIO_MODE_INPUT;
+  gpio_config.pull            = HAL_GPIO_PULL_NO;
+  if (HAL_GPIO_Init(LIDAR_INTR_PORT, LIDAR_INTR_PIN, &gpio_config) != HAL_OK)
   {
     return SYSTEM_PERIPHERAL_ERROR;
   }
@@ -115,7 +112,7 @@ system_status_t mx_gpio_default_init(void)
 system_status_t mx_gpio_default_deinit(void)
 {
   /* De-initialize pins of GPIOA port */
-  HAL_GPIO_DeInit(HAL_GPIOA, GPIO_OUT_PIN | LIDAR_INTR_PIN | SPI_CSN_PIN);
+  HAL_GPIO_DeInit(HAL_GPIOA, LIDAR_SYNC_PIN | SPI_CSN_PIN | LIDAR_INTR_PIN);
 
   /* De-initialize pins of GPIOB port */
   HAL_GPIO_DeInit(HAL_GPIOB, IMU_INT1_PIN | IMU_INT2_PIN | LIDAR_SHDN_PIN | LED_ONN_PIN);

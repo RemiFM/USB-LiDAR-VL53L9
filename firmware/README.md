@@ -1,6 +1,6 @@
 # Firmware (STM32C552KEU6)
 
-Firmware for the board's STM32C552: streams the VL53L9 LiDAR (54×42 zones, ~35 fps) and the LSM6DSV16BX IMU (120 Hz) over USB using the binary protocol in [`app/protocol.h`](app/protocol.h).
+Firmware for the board's STM32C552: streams the VL53L9 LiDAR (54×42 zones, ~35 fps) and the LSM6DSV16X IMU (120 Hz) over USB using the binary protocol in [`app/protocol.h`](app/protocol.h).
 
 ## Requirements
 

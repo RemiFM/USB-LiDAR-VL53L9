@@ -2,558 +2,657 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "f74f2218-c30e-45a2-93ff-09be1aef6a2e")
-	(paper "A4")
+	(uuid "0f9f719d-09f7-46af-8a48-5c79f273809d")
+	(paper "A5")
 	(title_block
-		(title "USB-C LiDAR Node (VL53L9)")
+		(title "USB-LiDAR-VL53L9")
+		(date "2026-06-06")
+		(rev "PBBA (v0.2)")
+		(company "Ponca")
+		(comment 1 "Remi De Coster")
 	)
 	(lib_symbols)
-	(wire
-		(pts
-			(xy 86.36 74.93) (xy 101.6 74.93)
+	(text "USB-C accessory device with VL53L9 Time of Flight sensor & 6-axis IMU"
+		(exclude_from_sim no)
+		(at 46.1815 31.75 0)
+		(effects
+			(font
+				(face "Ubuntu")
+				(size 2.54 2.54)
+				(color 72 72 72 1)
+			)
+			(justify left)
 		)
-		(stroke
-			(width 0)
-			(type default)
+		(uuid "95b32004-0087-4235-8ada-646cafe28856")
+	)
+	(text "USB-LiDAR-VL53L9"
+		(exclude_from_sim no)
+		(at 102.235 26.035 0)
+		(effects
+			(font
+				(face "Ubuntu")
+				(size 5.08 5.08)
+				(bold yes)
+				(color 72 72 72 1)
+			)
 		)
-		(uuid "0005e031-4253-4228-bbef-4faf57b82175")
+		(uuid "a04541cf-2cbf-43d6-aed5-0693d18eeafb")
 	)
 	(wire
 		(pts
-			(xy 132.08 71.12) (xy 147.32 71.12)
+			(xy 66.04 57.15) (xy 77.47 57.15)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "25d3c448-59df-4152-8ceb-c15f36a1d491")
+		(uuid "18a6c85f-affd-4b6b-a790-0c75b40dc59d")
 	)
 	(wire
 		(pts
-			(xy 132.08 57.15) (xy 147.32 57.15)
+			(xy 128.27 45.72) (xy 139.7 45.72)
 		)
 		(stroke
 			(width 0)
 			(type default)
+			(color 39 98 104 1)
 		)
-		(uuid "3702bca4-577d-4b09-80a9-f7a864b37c95")
+		(uuid "2dd30ad7-9ec4-49b9-b5b1-54b17adb1251")
 	)
 	(wire
 		(pts
-			(xy 86.36 57.15) (xy 101.6 57.15)
+			(xy 128.27 63.5) (xy 139.7 63.5)
 		)
 		(stroke
 			(width 0)
 			(type default)
+			(color 39 98 104 1)
 		)
-		(uuid "50f43949-f921-40f0-90f1-6d935944ed6e")
+		(uuid "5ced06d6-4498-41eb-a467-964b7cc33a75")
 	)
 	(wire
 		(pts
-			(xy 132.08 64.77) (xy 147.32 64.77)
+			(xy 66.04 45.72) (xy 77.47 45.72)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "553c3c19-ca62-415d-b96d-ac76f86cc956")
+		(uuid "5d1fb83e-7112-4a36-9cfb-de771ad7ebfc")
 	)
 	(wire
 		(pts
-			(xy 132.08 68.58) (xy 147.32 68.58)
+			(xy 66.04 53.34) (xy 77.47 53.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "777d58ce-fd65-4923-bd0b-5c809e27bbba")
+		(uuid "76b1b80c-9378-4a84-bf85-bf3b543e1643")
 	)
 	(wire
 		(pts
-			(xy 132.08 59.69) (xy 147.32 59.69)
+			(xy 66.04 49.53) (xy 77.47 49.53)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "79ab92f9-428e-4e8b-9992-d8402f2715ff")
+		(uuid "8b811495-b1ed-4690-b8d2-7802008e3b01")
 	)
 	(wire
 		(pts
-			(xy 132.08 62.23) (xy 147.32 62.23)
+			(xy 66.04 63.5) (xy 77.47 63.5)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7de28e5f-c32b-4b3b-921d-1e47d262004b")
+		(uuid "8f8da143-16b9-4e11-b341-54f2566c9c8a")
 	)
 	(wire
 		(pts
-			(xy 86.36 71.12) (xy 101.6 71.12)
+			(xy 128.27 55.88) (xy 139.7 55.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
+			(color 39 98 104 1)
 		)
-		(uuid "a2c0d4a9-a406-42f7-817b-a8fde135cd65")
+		(uuid "9edfccbd-22ab-436b-a00f-d9ae409631d5")
 	)
 	(wire
 		(pts
-			(xy 86.36 67.31) (xy 101.6 67.31)
+			(xy 66.04 67.31) (xy 77.47 67.31)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a826cede-bb25-403b-963b-d50c9671978d")
+		(uuid "a4b6b2da-361c-4d05-b162-d6874da65e50")
 	)
 	(wire
 		(pts
-			(xy 86.36 59.69) (xy 101.6 59.69)
+			(xy 128.27 49.53) (xy 139.7 49.53)
 		)
 		(stroke
 			(width 0)
 			(type default)
+			(color 39 98 104 1)
 		)
-		(uuid "c2969dad-f4be-4c3d-9562-cd7fd008f4ba")
+		(uuid "aa4cfca8-733c-4554-9dbd-0b5caaa830f4")
 	)
 	(wire
 		(pts
-			(xy 86.36 78.74) (xy 101.6 78.74)
+			(xy 128.27 59.69) (xy 139.7 59.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
+			(color 39 98 104 1)
 		)
-		(uuid "ca93dc09-a5ad-4276-aef7-fc7a20baf873")
+		(uuid "aff42e4e-d89b-4d72-83cc-6cffbde05e6b")
+	)
+	(wire
+		(pts
+			(xy 128.27 67.31) (xy 139.7 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 39 98 104 1)
+		)
+		(uuid "c1562f74-8dc6-4f1b-b17b-f27667652d8e")
 	)
 	(sheet
-		(at 101.6 53.34)
-		(size 30.48 34.29)
+		(at 77.47 91.44)
+		(size 50.8 19.05)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(stroke
-			(width 0.2286)
+			(width 0.254)
 			(type solid)
+			(color 166 38 66 1)
 		)
 		(fill
-			(color 255 255 194 1)
+			(color 240 188 199 1)
 		)
-		(uuid "3d29260a-8d7f-4119-a0e3-1d027e51dbb9")
-		(property "Sheetname" "Microcontroller"
-			(at 101.6 52.4633 0)
+		(uuid "35842e5e-fb6c-454b-81c6-9e544f7c0c7c")
+		(property "Sheetname" "[3] Power"
+			(at 77.47 90.2331 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.524 1.524)
-					(thickness 0.254)
+					(face "Ubuntu")
+					(size 1.905 1.905)
+					(thickness 0.4064)
 					(bold yes)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "MCU.kicad_sch"
-			(at 101.6 88.2527 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "SCL_3V3" output
-			(at 101.6 57.15 180)
-			(uuid "a7bb3ac8-65e6-4097-9e51-ef67f87b02fa")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "SDA_3V3" bidirectional
-			(at 101.6 59.69 180)
-			(uuid "ecf0513b-0179-43e9-8d77-7e4a1c6fefcb")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "SPI_SCK" output
-			(at 132.08 57.15 0)
-			(uuid "e33cb4fb-ac9e-4028-990c-bdfff91a274b")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "SPI_~{CS}" output
-			(at 132.08 59.69 0)
-			(uuid "9710084a-386a-49e5-b24b-5441e171ccd0")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "SPI_MISO" input
-			(at 132.08 62.23 0)
-			(uuid "c6169d46-d02d-4e2c-9132-66613c35475c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "SPI_MOSI" output
-			(at 132.08 64.77 0)
-			(uuid "47510b76-178a-4165-b794-ada055aaf2c2")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "IMU_INT1" input
-			(at 132.08 68.58 0)
-			(uuid "e70f6386-030a-415d-8570-e2981f666238")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "IMU_INT2" input
-			(at 132.08 71.12 0)
-			(uuid "90e68183-6991-45ed-bf7f-74fd49f94b03")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "LIDAR_CLK" output
-			(at 101.6 67.31 180)
-			(uuid "b4083748-82da-4981-afce-220bb31a578c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "LIDAR_SHDN" output
-			(at 101.6 74.93 180)
-			(uuid "0d23ca73-05e1-4254-aa0e-c9c6d93c2dd2")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "LIDAR_SYNC" output
-			(at 101.6 71.12 180)
-			(uuid "5db79bcf-83a0-480e-8544-10feae8a0259")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "LIDAR_INTR" input
-			(at 101.6 78.74 180)
-			(uuid "690fa8cc-9b7b-44f6-82fd-a88a1b9c8190")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "USB-LiDAR-VL53L9"
-				(path "/f74f2218-c30e-45a2-93ff-09be1aef6a2e"
-					(page "5")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 101.6 96.52)
-		(size 30.48 21.59)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.2286)
-			(type solid)
-		)
-		(fill
-			(color 255 194 194 1)
-		)
-		(uuid "5a5bb877-d599-4977-95b0-8c1a8ee6fefa")
-		(property "Sheetname" "Power"
-			(at 101.6 95.8084 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-					(thickness 0.254)
-					(bold yes)
+					(color 72 72 72 1)
 				)
 				(justify left bottom)
 			)
 		)
 		(property "Sheetfile" "power.kicad_sch"
-			(at 101.6 118.6946 0)
+			(at 77.47 111.1889 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "Ubuntu")
 					(size 1.27 1.27)
+					(color 72 72 72 1)
 				)
 				(justify left top)
 			)
 		)
 		(instances
 			(project "USB-LiDAR-VL53L9"
-				(path "/f74f2218-c30e-45a2-93ff-09be1aef6a2e"
-					(page "2")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 60.96 53.34)
-		(size 25.4 29.21)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.2286)
-			(type solid)
-		)
-		(fill
-			(color 194 255 255 1)
-		)
-		(uuid "89073032-b5a9-4994-931e-998ef2659408")
-		(property "Sheetname" "LiDAR Sensor"
-			(at 60.96 52.4633 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-					(thickness 0.254)
-					(bold yes)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "lidar.kicad_sch"
-			(at 60.96 83.1727 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "SCL_3V3" input
-			(at 86.36 57.15 0)
-			(uuid "97d42038-c9fb-467b-885f-879d4d064d5d")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "SDA_3V3" bidirectional
-			(at 86.36 59.69 0)
-			(uuid "b19864b4-c945-4ff1-8bac-0248ffecf85f")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "LIDAR_CLK" input
-			(at 86.36 67.31 0)
-			(uuid "1dd92739-f1f7-487a-95e1-c1537ea0d551")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "LIDAR_SHDN" input
-			(at 86.36 74.93 0)
-			(uuid "0b6f922c-d114-4d2e-998b-6553d7d243b1")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "LIDAR_SYNC" input
-			(at 86.36 71.12 0)
-			(uuid "0aadd455-8315-4875-bb00-cdd4480a638e")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "LIDAR_INTR" output
-			(at 86.36 78.74 0)
-			(uuid "351432a9-1076-4ef0-840f-a74f240bf5a6")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(instances
-			(project "USB-LiDAR-VL53L9"
-				(path "/f74f2218-c30e-45a2-93ff-09be1aef6a2e"
+				(path "/0f9f719d-09f7-46af-8a48-5c79f273809d"
 					(page "3")
 				)
 			)
 		)
 	)
 	(sheet
-		(at 147.32 53.34)
-		(size 25.4 21.59)
+		(at 77.47 41.91)
+		(size 50.8 36.83)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(stroke
-			(width 0.2286)
+			(width 0.254)
 			(type solid)
+			(color 39 98 104 1)
 		)
 		(fill
-			(color 194 255 194 1)
+			(color 179 222 226 1)
 		)
-		(uuid "ab4da3c3-99ce-4525-831c-d6047ff492e2")
-		(property "Sheetname" "IMU Sensor"
-			(at 147.32 52.4633 0)
+		(uuid "696fdcf3-741a-4bae-9ce5-b5a25630068d")
+		(property "Sheetname" "[2] Microcontroller"
+			(at 77.47 40.7031 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.524 1.524)
-					(thickness 0.254)
+					(face "Ubuntu")
+					(size 1.905 1.905)
+					(thickness 0.4064)
 					(bold yes)
+					(color 72 72 72 1)
 				)
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "IMU.kicad_sch"
-			(at 147.32 75.5527 0)
+		(property "Sheetfile" "MCU.kicad_sch"
+			(at 77.47 79.4389 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
+					(face "Ubuntu")
 					(size 1.27 1.27)
+					(color 72 72 72 1)
 				)
 				(justify left top)
 			)
 		)
-		(pin "IMU_INT1" output
-			(at 147.32 68.58 180)
-			(uuid "cdfdd778-f1d3-4876-b139-54959857e5b9")
+		(pin "LIDAR_CLK" output
+			(at 128.27 55.88 0)
+			(uuid "1a48520f-e92f-4b6d-aa26-b6870a4d8e1b")
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.1588)
+					(color 39 98 104 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "LIDAR_SYNC" output
+			(at 128.27 63.5 0)
+			(uuid "60998c5d-97ce-4768-82c0-a580ec062817")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.1588)
+					(color 39 98 104 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDA_3V3" bidirectional
+			(at 128.27 45.72 0)
+			(uuid "9e55b856-3f51-4afe-a221-16ca5927d724")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.1588)
+					(color 39 98 104 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "LIDAR_SHDN" output
+			(at 128.27 59.69 0)
+			(uuid "d47c2e9a-057e-433b-9075-859a741ba2ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.1588)
+					(color 39 98 104 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "LIDAR_INTR" input
+			(at 128.27 67.31 0)
+			(uuid "ce01a7d2-179c-41e3-8f0f-5f2679043fb3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.1588)
+					(color 39 98 104 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "SCL_3V3" output
+			(at 128.27 49.53 0)
+			(uuid "8b8d5267-c819-4eff-bb94-6fb3d1533c34")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.1588)
+					(color 39 98 104 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "IMU_INT1" input
+			(at 77.47 63.5 180)
+			(uuid "1aa1f6a1-47bb-4c2a-88b1-5b8f43830e31")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.1588)
+					(color 39 98 104 1)
 				)
 				(justify left)
 			)
 		)
-		(pin "IMU_INT2" output
-			(at 147.32 71.12 180)
-			(uuid "9f891d4f-5a22-40f8-ac24-68dd84ffd140")
+		(pin "SPI_MISO" input
+			(at 77.47 45.72 180)
+			(uuid "d03ad2f9-e257-4eed-bdd1-3edcd35057ee")
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.1588)
+					(color 39 98 104 1)
 				)
 				(justify left)
 			)
 		)
-		(pin "SPI_MISO" output
-			(at 147.32 62.23 180)
-			(uuid "ed0db49f-8ab2-427d-9dc5-8e1f61a5cddb")
+		(pin "IMU_INT2" input
+			(at 77.47 67.31 180)
+			(uuid "be256f72-5e5e-4fa6-8ed2-2454a2dbc4b9")
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.1588)
+					(color 39 98 104 1)
 				)
 				(justify left)
 			)
 		)
-		(pin "SPI_MOSI" input
-			(at 147.32 64.77 180)
-			(uuid "1b28d56b-31a2-47dc-a4d0-1f2539420de7")
+		(pin "SPI_~{CS}" output
+			(at 77.47 57.15 180)
+			(uuid "afc38c63-9384-4b6d-82bc-f03045390fc9")
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.1588)
+					(color 39 98 104 1)
 				)
 				(justify left)
 			)
 		)
-		(pin "SPI_SCK" input
-			(at 147.32 57.15 180)
-			(uuid "7928b5ca-f63d-4864-afad-5dca027bb00e")
+		(pin "SPI_MOSI" output
+			(at 77.47 49.53 180)
+			(uuid "36a03bce-9f90-41c2-9b8d-54dd0f517495")
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.1588)
+					(color 39 98 104 1)
 				)
 				(justify left)
 			)
 		)
-		(pin "SPI_~{CS}" input
-			(at 147.32 59.69 180)
-			(uuid "29263014-56cd-4775-bee7-3c675e91e279")
+		(pin "SPI_SCK" output
+			(at 77.47 53.34 180)
+			(uuid "6904fc59-4cf2-4f33-ae95-adea4ac5fda3")
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.1588)
+					(color 39 98 104 1)
 				)
 				(justify left)
 			)
 		)
 		(instances
 			(project "USB-LiDAR-VL53L9"
-				(path "/f74f2218-c30e-45a2-93ff-09be1aef6a2e"
+				(path "/0f9f719d-09f7-46af-8a48-5c79f273809d"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 27.94 41.91)
+		(size 38.1 36.83)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 64 88 55 1)
+		)
+		(fill
+			(color 199 216 192 1)
+		)
+		(uuid "ab048c90-8d24-4002-8735-6cbff1156c53")
+		(property "Sheetname" "[5] IMU Sensor"
+			(at 27.94 40.8682 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "Ubuntu")
+					(size 1.905 1.905)
+					(thickness 0.4064)
+					(bold yes)
+					(color 72 72 72 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "IMU.kicad_sch"
+			(at 27.94 79.4008 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "Ubuntu")
+					(size 1.27 1.27)
+					(color 72 72 72 1)
+				)
+				(justify left top)
+			)
+		)
+		(pin "SPI_MISO" output
+			(at 66.04 45.72 0)
+			(uuid "2dc53486-a700-4ded-a77e-faaad5a20aab")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.1588)
+					(color 64 88 55 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI_SCK" input
+			(at 66.04 53.34 0)
+			(uuid "b987c3c5-9852-41f3-a1bd-8bb070cfb10f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.1588)
+					(color 64 88 55 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "IMU_INT1" output
+			(at 66.04 63.5 0)
+			(uuid "eebd9162-176f-4b80-97f2-978848c3957c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.1588)
+					(color 64 88 55 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI_~{CS}" input
+			(at 66.04 57.15 0)
+			(uuid "8aef1108-481f-44e0-a7aa-16700a22aeb2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.1588)
+					(color 64 88 55 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "IMU_INT2" output
+			(at 66.04 67.31 0)
+			(uuid "7b93cc62-8c61-4be1-a4d1-013220da7a55")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.1588)
+					(color 64 88 55 1)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI_MOSI" input
+			(at 66.04 49.53 0)
+			(uuid "1e0d0133-68a9-40cd-9477-dd8cbf09bac8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.1588)
+					(color 64 88 55 1)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "USB-LiDAR-VL53L9"
+				(path "/0f9f719d-09f7-46af-8a48-5c79f273809d"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 139.7 41.91)
+		(size 38.1 36.83)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.254)
+			(type solid)
+			(color 64 88 55 1)
+		)
+		(fill
+			(color 199 216 192 1)
+		)
+		(uuid "e1b72003-e2ad-4fc0-a3ae-b80e7b0b00ab")
+		(property "Sheetname" "[4] LiDAR Sensor"
+			(at 139.7 40.7031 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "Ubuntu")
+					(size 1.905 1.905)
+					(thickness 0.4064)
+					(bold yes)
+					(color 72 72 72 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "lidar.kicad_sch"
+			(at 139.7 79.4389 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(face "Ubuntu")
+					(size 1.27 1.27)
+					(color 72 72 72 1)
+				)
+				(justify left top)
+			)
+		)
+		(pin "SCL_3V3" input
+			(at 139.7 49.53 180)
+			(uuid "523c5006-02d9-440b-8896-9d63f9b650e2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 64 88 55 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "SDA_3V3" bidirectional
+			(at 139.7 45.72 180)
+			(uuid "02060e76-3c7c-46d3-8d1d-9bb56367da08")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 64 88 55 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "LIDAR_CLK" input
+			(at 139.7 55.88 180)
+			(uuid "31f8780b-5c5e-4ce5-a33d-4d82b5c05418")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 64 88 55 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "LIDAR_SHDN" input
+			(at 139.7 59.69 180)
+			(uuid "a9dc627e-b293-49c2-9080-f12a32b9d360")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 64 88 55 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "LIDAR_SYNC" input
+			(at 139.7 63.5 180)
+			(uuid "6cd3dbe8-7e88-4b44-a2eb-ab564c9096ab")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 64 88 55 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "LIDAR_INTR" output
+			(at 139.7 67.31 180)
+			(uuid "f7ff577c-2793-449a-9499-ca98c0b512b0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(color 64 88 55 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "USB-LiDAR-VL53L9"
+				(path "/0f9f719d-09f7-46af-8a48-5c79f273809d"
 					(page "4")
 				)
 			)
