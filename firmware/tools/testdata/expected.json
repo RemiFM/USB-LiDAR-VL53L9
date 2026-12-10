@@ -1,0 +1,83 @@
+{
+  "packets": [
+    {
+      "type": 1,
+      "seq": 0,
+      "t_us": 1000000,
+      "length": 60,
+      "crc32": 1909863834
+    },
+    {
+      "type": 3,
+      "seq": 1,
+      "t_us": 1000100,
+      "length": 36,
+      "crc32": 1755319580
+    },
+    {
+      "type": 16,
+      "seq": 2,
+      "t_us": 1008333,
+      "length": 32,
+      "crc32": 1594335174
+    },
+    {
+      "type": 33,
+      "seq": 4,
+      "t_us": 1020000,
+      "length": 2332,
+      "crc32": 2246028009
+    },
+    {
+      "type": 32,
+      "seq": 5,
+      "t_us": 5000000123,
+      "length": 14854,
+      "crc32": 3674172804
+    },
+    {
+      "type": 2,
+      "seq": 9,
+      "t_us": 5000000200,
+      "length": 31,
+      "crc32": 2988457869
+    }
+  ],
+  "crc_errors": 1,
+  "seq_gaps": 2,
+  "status": {
+    "imu_variant": 3,
+    "imu_whoami": 113,
+    "imu_streaming": 1,
+    "lidar_state": 3,
+    "lidar_bus": 2,
+    "led_mode": 0,
+    "lidar_bus_hz": 12000000,
+    "lidar_frames": 1234,
+    "lidar_dropped": 5,
+    "lidar_errors": 2,
+    "lidar_last_error": -5,
+    "imu_samples": 98765,
+    "tx_dropped": 1
+  },
+  "imu": {
+    "sample": 42,
+    "accel_mg": [
+      12.5,
+      -1003.0,
+      192.25
+    ],
+    "gyro_mdps": [
+      -140.0,
+      2485.0,
+      630.0
+    ],
+    "temp_c": 25.75
+  },
+  "lidar_frame": {
+    "frame": 7,
+    "width": 54,
+    "height": 42,
+    "raw_size": 14842
+  }
+}

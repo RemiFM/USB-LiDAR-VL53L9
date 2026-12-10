@@ -46,3 +46,6 @@ fp-info-cache
 
 # Office/editor backups
 *.bkp
+
+# Python
+__pycache__/
