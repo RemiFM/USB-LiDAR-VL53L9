@@ -18,18 +18,21 @@ import zlib
 from pathlib import Path
 
 import serial
+from serial.tools import list_ports
 
 SYNC = b'\xa5\x5a'
 HEADER = struct.Struct('<2sBBIQI')          # sync, type, version, seq, t_us, length
 TYPES = {0x01: 'INFO', 0x02: 'LOG', 0x03: 'STATUS', 0x10: 'IMU', 0x20: 'LIDAR_FRAME', 0x21: 'LIDAR_CALIB'}
-STATUS = struct.Struct('<6BH7I')            # proto_status_t, 36 bytes
+STATUS = struct.Struct('<6BH4Ii2I')         # proto_status_t, 36 bytes (lidar_last_error is int32)
 STATUS_FIELDS = ('imu_variant', 'imu_whoami', 'imu_streaming', 'lidar_state', 'lidar_bus', 'led_mode',
                  'reserved', 'lidar_bus_hz', 'lidar_frames', 'lidar_dropped', 'lidar_errors',
                  'lidar_last_error', 'imu_samples', 'tx_dropped')
 
 
 def find_port():
-    ports = sorted(glob.glob('/dev/serial/by-id/usb-RemiFM_*'))
+    # By USB ID first (works on Linux, macOS and Windows), then the Linux by-id link.
+    ports = sorted(p.device for p in list_ports.comports() if (p.vid, p.pid) == (0xCAFE, 0x4010))
+    ports = ports or sorted(glob.glob('/dev/serial/by-id/usb-RemiFM_*'))
     return ports[0] if ports else '/dev/ttyACM0'
 
 
