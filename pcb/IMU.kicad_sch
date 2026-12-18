@@ -809,7 +809,7 @@
 		)
 		(uuid "96354735-45c6-4408-8a04-003997b18b17")
 	)
-	(text_box "Verify footprint"
+	(text_box "verify footprint"
 		(exclude_from_sim no)
 		(at 127 125.73 0)
 		(size 20.32 8.89)
@@ -817,17 +817,17 @@
 		(stroke
 			(width 0)
 			(type solid)
-			(color 148 194 148 1)
+			(color 192 96 0 1)
 		)
 		(fill
 			(type color)
-			(color 228 247 228 1)
+			(color 255 229 191 1)
 		)
 		(effects
 			(font
 				(face "Ubuntu")
-				(size 1.27 1.27)
-				(color 132 0 0 1)
+				(size 2.032 2.032)
+				(color 72 72 72 1)
 			)
 		)
 		(uuid "6c135c54-ef3b-46a4-9b3d-93f838128df1")
