@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "USB-LiDAR-VL53L9")
-		(date "2026-06-13")
+		(date "2026-12-21")
 		(rev "PBBA (v0.2)")
 		(company "Ponca")
 		(comment 1 "Remi De Coster")
@@ -3020,7 +3020,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "0844e117-34dc-4f24-ade1-c34afbecaecb")
 		(property "Reference" "C23"
 			(at 59.055 81.28 0)

@@ -1,0 +1,13 @@
+{
+  "board": "/home/remi/Documents/GitHub/USB-LiDAR-VL53L9/pcb/USB-LiDAR-VL53L9.kicad_pcb",
+  "timestamp": "2026-12-21T23:00:00",
+  "total_violations": 0,
+  "violation_counts": {},
+  "severity_counts": {
+    "error": 0,
+    "warning": 0,
+    "info": 0
+  },
+  "category_counts": {},
+  "violations": []
+}

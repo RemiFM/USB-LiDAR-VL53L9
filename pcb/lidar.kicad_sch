@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "USB-LiDAR-VL53L9")
-		(date "2026-06-13")
+		(date "2026-12-21")
 		(rev "PBBA (v0.2)")
 		(company "Ponca")
 		(comment 1 "Remi De Coster")
@@ -4567,6 +4567,142 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 242.57 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1167e015-a388-4621-bab6-e40460354bb6")
+		(property "Reference" "C5"
+			(at 245.745 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7µF"
+			(at 245.745 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 243.5352 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C69335.pdf"
+			(at 242.57 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CAP CER 4.7uF 25V X5R 0603"
+			(at 242.57 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A475KA8NQNC"
+			(at 242.57 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 242.57 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C69335"
+			(at 242.57 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 245.745 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 245.745 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "37024c1f-3996-44b8-a634-0f6e80e98e97")
+		)
+		(pin "2"
+			(uuid "c95a8f3f-c993-4b2b-a222-da4699c7f8d3")
+		)
+		(instances
+			(project "USB-LiDAR-VL53L9"
+				(path "/0f9f719d-09f7-46af-8a48-5c79f273809d/e1b72003-e2ad-4fc0-a3ae-b80e7b0b00ab"
+					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 165.1 137.16 0)
 		(unit 1)
@@ -4958,7 +5094,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 230.8352 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -4969,7 +5105,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C307423.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C69335.pdf"
 			(at 229.87 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -4980,7 +5116,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 4.7uF 6.3V X5R 0402"
+		(property "Description" "CAP CER 4.7uF 25V X5R 0603"
 			(at 229.87 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -4991,7 +5127,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05A475MQ5NRNC"
+		(property "MPN" "CL10A475KA8NQNC"
 			(at 229.87 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -5013,7 +5149,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C307423"
+		(property "LCSC Part #" "C69335"
 			(at 229.87 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -5024,7 +5160,7 @@
 				)
 			)
 		)
-		(property "Package" "0402"
+		(property "Package" "0603"
 			(at 233.045 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5035,7 +5171,7 @@
 				(justify left)
 			)
 		)
-		(property "Voltage" "6.3V"
+		(property "Voltage" "25V"
 			(at 233.045 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9501,142 +9637,6 @@
 			(project "USB-LiDAR-VL53L9"
 				(path "/0f9f719d-09f7-46af-8a48-5c79f273809d/e1b72003-e2ad-4fc0-a3ae-b80e7b0b00ab"
 					(reference "#PWR01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 242.57 88.9 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "dea8f86e-4f1c-49e2-a9b5-b60691b887a8")
-		(property "Reference" "C5"
-			(at 245.745 85.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4.7µF"
-			(at 245.745 87.63 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 243.5352 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C307423.pdf"
-			(at 242.57 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "CAP CER 4.7uF 6.3V X5R 0402"
-			(at 242.57 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL05A475MQ5NRNC"
-			(at 242.57 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 242.57 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C307423"
-			(at 242.57 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Package" "0402"
-			(at 245.745 90.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Voltage" "6.3V"
-			(at 245.745 92.71 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "e42f13cc-a716-42b1-be09-aa39ceb2078c")
-		)
-		(pin "2"
-			(uuid "97aaa9fc-4c71-4ee3-86cb-0a62854201d8")
-		)
-		(instances
-			(project "USB-LiDAR-VL53L9"
-				(path "/0f9f719d-09f7-46af-8a48-5c79f273809d/e1b72003-e2ad-4fc0-a3ae-b80e7b0b00ab"
-					(reference "C5")
 					(unit 1)
 				)
 			)

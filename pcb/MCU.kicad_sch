@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "USB-LiDAR-VL53L9")
-		(date "2026-06-13")
+		(date "2026-12-21")
 		(rev "PBBA (v0.2)")
 		(company "Ponca")
 		(comment 1 "Remi De Coster")
@@ -4669,10 +4669,10 @@
 		)
 		(uuid "eed71ac6-62e4-4746-bc71-aa19349d9454")
 	)
-	(text_box "Notes?"
+	(text_box "PA3 must be open-drain, pulled up to 1.8V"
 		(exclude_from_sim no)
-		(at 19.05 38.1 0)
-		(size 20.32 8.89)
+		(at 130.81 113.03 0)
+		(size 21.59 8.89)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -4723,12 +4723,6 @@
 		(uuid "40f61fa0-8553-4f23-9ebf-f0c9ee5b052d")
 	)
 	(junction
-		(at 64.77 77.47)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "46d61e40-96ef-4781-9349-1cb95e3b8361")
-	)
-	(junction
 		(at 252.73 118.11)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4753,6 +4747,12 @@
 		(uuid "6947a226-a3d1-4124-8bc8-55094307ced2")
 	)
 	(junction
+		(at 81.28 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6db7fd3f-be0c-459c-b5c6-663096ba645d")
+	)
+	(junction
 		(at 207.01 157.48)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4769,6 +4769,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8026a347-c352-438d-b93d-5243a9984e5a")
+	)
+	(junction
+		(at 41.91 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "80df8234-06b6-4e9a-9d7b-c717c1203073")
 	)
 	(junction
 		(at 191.77 86.36)
@@ -4835,6 +4841,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "adad24d0-8c25-4559-b037-be38460a2411")
+	)
+	(junction
+		(at 62.23 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "adb167d7-6c58-48f0-97df-03a9a7ec5413")
 	)
 	(junction
 		(at 219.71 137.16)
@@ -4909,6 +4921,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 72 72 72 1)
 		)
 		(uuid "01f2c089-84dc-4420-8ed3-43c5d365bb52")
 	)
@@ -4951,16 +4964,6 @@
 			(type default)
 		)
 		(uuid "0bca21d1-43cd-48d7-9588-7dc1a6c99751")
-	)
-	(wire
-		(pts
-			(xy 64.77 77.47) (xy 82.55 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0d2d058e-9123-4361-9582-3f4cd7720883")
 	)
 	(wire
 		(pts
@@ -5022,6 +5025,16 @@
 		)
 		(uuid "14c814e2-e7ff-4aaa-879e-7d54ed8f13ad")
 	)
+	(wire
+		(pts
+			(xy 78.74 60.96) (xy 81.28 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18013569-5045-46c5-b5f7-10ab3cc56083")
+	)
 	(polyline
 		(pts
 			(xy 184.15 129.54) (xy 185.42 129.54)
@@ -5029,6 +5042,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 72 72 72 1)
 		)
 		(uuid "19504dd3-59ad-45fa-92e9-ba1647ef2ad1")
 	)
@@ -5119,6 +5133,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 72 72 72 1)
 		)
 		(uuid "22297b3d-5c37-4670-b4f8-ba3dcec53e7b")
 	)
@@ -5229,12 +5244,13 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 72 72 72 1)
 		)
 		(uuid "31fabebc-55ed-4c15-bba8-394a7b531d12")
 	)
 	(wire
 		(pts
-			(xy 81.28 58.42) (xy 81.28 81.28)
+			(xy 81.28 58.42) (xy 81.28 60.96)
 		)
 		(stroke
 			(width 0)
@@ -5389,6 +5405,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 72 72 72 1)
 		)
 		(uuid "4909e67c-1c0d-4e9b-b80b-1171719cd5b0")
 	)
@@ -5409,6 +5426,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 72 72 72 1)
 		)
 		(uuid "4b25f2f5-9454-46ca-ae7e-d88cb8da74ff")
 	)
@@ -5429,6 +5447,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 72 72 72 1)
 		)
 		(uuid "4b6319fd-cf75-480d-bf9e-ab42689005eb")
 	)
@@ -5469,6 +5488,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 72 72 72 1)
 		)
 		(uuid "50881898-b372-4db8-ab86-e21cd8b70ab8")
 	)
@@ -5694,6 +5714,16 @@
 	)
 	(wire
 		(pts
+			(xy 81.28 60.96) (xy 81.28 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e08346b-1e71-47d3-bcd4-17e029f61879")
+	)
+	(wire
+		(pts
 			(xy 207.01 46.99) (xy 212.09 46.99)
 		)
 		(stroke
@@ -5744,7 +5774,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 74.93) (xy 64.77 77.47)
+			(xy 62.23 74.93) (xy 62.23 77.47)
 		)
 		(stroke
 			(width 0)
@@ -5859,6 +5889,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 72 72 72 1)
 		)
 		(uuid "8985086a-6d6f-48cc-ac04-137b7c418d6f")
 	)
@@ -5879,6 +5910,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 72 72 72 1)
 		)
 		(uuid "89e1e77b-b98b-456c-b8c4-ef25c7b0d4b7")
 	)
@@ -5909,12 +5941,13 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 72 72 72 1)
 		)
 		(uuid "900198cb-ecf3-4289-aa8f-8f55061d6671")
 	)
 	(wire
 		(pts
-			(xy 41.91 77.47) (xy 45.72 77.47)
+			(xy 41.91 77.47) (xy 48.26 77.47)
 		)
 		(stroke
 			(width 0)
@@ -5941,6 +5974,16 @@
 			(type default)
 		)
 		(uuid "963af23a-ea20-4b8a-ad65-007aebc3cae3")
+	)
+	(wire
+		(pts
+			(xy 62.23 77.47) (xy 82.55 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "967fdad4-0198-4bf7-9864-255f13d33cf9")
 	)
 	(wire
 		(pts
@@ -5989,6 +6032,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 72 72 72 1)
 		)
 		(uuid "9a95003b-4501-4d79-96fe-e21c460185b7")
 	)
@@ -6124,7 +6168,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 77.47) (xy 64.77 77.47)
+			(xy 55.88 77.47) (xy 62.23 77.47)
 		)
 		(stroke
 			(width 0)
@@ -6181,6 +6225,16 @@
 			(type default)
 		)
 		(uuid "b4a4b8b6-1c73-48ff-966b-e03b76a7e75f")
+	)
+	(wire
+		(pts
+			(xy 41.91 74.93) (xy 41.91 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b66e0ba6-0ef0-43c7-97f0-972488e1eded")
 	)
 	(wire
 		(pts
@@ -6349,6 +6403,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 72 72 72 1)
 		)
 		(uuid "d0f6d9cf-f536-465a-bb8b-a4c08f8eeeae")
 	)
@@ -6429,6 +6484,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 72 72 72 1)
 		)
 		(uuid "e106649b-1b5c-47f6-b8ae-a91fbc18439c")
 	)
@@ -6439,6 +6495,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 72 72 72 1)
 		)
 		(uuid "e10aeabb-b70a-456f-a4c8-ebde8efb77f7")
 	)
@@ -6459,6 +6516,7 @@
 		(stroke
 			(width 0)
 			(type default)
+			(color 72 72 72 1)
 		)
 		(uuid "e21fa476-9a14-4102-a240-bd3c3b7d06fc")
 	)
@@ -7462,7 +7520,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 49.53 77.47 90)
+		(at 52.07 77.47 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -7473,7 +7531,7 @@
 		(dnp no)
 		(uuid "0dcbaf06-19f9-47ff-950e-f83894f59950")
 		(property "Reference" "R8"
-			(at 49.53 73.025 90)
+			(at 52.07 73.025 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7483,7 +7541,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 49.53 74.93 90)
+			(at 52.07 74.93 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7493,7 +7551,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 49.53 75.692 90)
+			(at 52.07 75.692 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7504,7 +7562,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C60490.pdf"
-			(at 49.53 77.47 0)
+			(at 52.07 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7515,7 +7573,7 @@
 			)
 		)
 		(property "Description" "RES 10kΩ ±1% 62.5mW 0402"
-			(at 49.53 77.47 0)
+			(at 52.07 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7526,7 +7584,7 @@
 			)
 		)
 		(property "MPN" "RC0402FR-0710KL"
-			(at 49.53 77.47 0)
+			(at 52.07 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7537,7 +7595,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 49.53 77.47 0)
+			(at 52.07 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7548,7 +7606,7 @@
 			)
 		)
 		(property "LCSC Part #" "C60490"
-			(at 49.53 77.47 0)
+			(at 52.07 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7559,7 +7617,7 @@
 			)
 		)
 		(property "Package" "0402"
-			(at 49.53 80.01 90)
+			(at 52.07 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8632,6 +8690,115 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 78.74 60.96 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "2acc0ac5-400a-41a4-b4ac-1828360078f7")
+		(property "Reference" "TP2"
+			(at 71.12 59.69 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 71.12 62.23 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "USB-LiDAR-VL53L9:TestPoint_Pad_D0.8mm"
+			(at 78.74 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 78.74 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Test Point"
+			(at 78.74 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 78.74 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 78.74 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" ""
+			(at 78.74 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a91127ed-0d2c-4917-a1de-484cb58023ce")
+		)
+		(instances
+			(project "USB-LiDAR-VL53L9"
+				(path "/0f9f719d-09f7-46af-8a48-5c79f273809d/696fdcf3-741a-4bae-9ce5-b5a25630068d"
+					(reference "TP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "USB-LiDAR-VL53L9:RCLAMP0522P-ES")
 		(at 241.3 63.5 0)
 		(unit 1)
@@ -9290,6 +9457,142 @@
 			(project "USB-LiDAR-VL53L9"
 				(path "/0f9f719d-09f7-46af-8a48-5c79f273809d/696fdcf3-741a-4bae-9ce5-b5a25630068d"
 					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 27.94 170.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3bb86993-e4e5-4163-a0bd-cc24b816dff0")
+		(property "Reference" "C12"
+			(at 31.115 166.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7µF"
+			(at 31.115 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 28.9052 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C69335.pdf"
+			(at 27.94 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CAP CER 4.7uF 25V X5R 0603"
+			(at 27.94 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A475KA8NQNC"
+			(at 27.94 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 27.94 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C69335"
+			(at 27.94 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 31.115 171.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Voltage" "25V"
+			(at 31.115 173.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "1ff86e76-c9e7-4ecb-b345-e6f8cdada918")
+		)
+		(pin "2"
+			(uuid "8b4ef05b-350a-443c-9b64-62f9b5ffb6a3")
+		)
+		(instances
+			(project "USB-LiDAR-VL53L9"
+				(path "/0f9f719d-09f7-46af-8a48-5c79f273809d/696fdcf3-741a-4bae-9ce5-b5a25630068d"
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -11688,39 +11991,37 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 64.77 74.93 0)
+		(at 62.23 74.93 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "b51b5a35-10f9-46f0-8dca-1d0d858104ab")
 		(property "Reference" "TP1"
-			(at 62.23 70.3579 0)
+			(at 62.23 66.675 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Value" "TestPoint"
-			(at 62.23 72.8979 0)
+		(property "Value" "BOOT0"
+			(at 62.23 69.215 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 69.85 74.93 0)
+		(property "Footprint" "USB-LiDAR-VL53L9:TestPoint_Pad_D0.8mm"
+			(at 67.31 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11731,7 +12032,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 69.85 74.93 0)
+			(at 67.31 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11741,8 +12042,41 @@
 				)
 			)
 		)
-		(property "Description" "test point"
-			(at 64.77 74.93 0)
+		(property "Description" "Test Point"
+			(at 62.23 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 62.23 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 62.23 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" ""
+			(at 62.23 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12159,142 +12493,6 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 27.94 170.18 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d1f51cbe-c3e4-4c88-89d9-1680c829447c")
-		(property "Reference" "C12"
-			(at 31.115 166.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4.7µF"
-			(at 31.115 168.91 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 28.9052 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C307423.pdf"
-			(at 27.94 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "CAP CER 4.7uF 6.3V X5R 0402"
-			(at 27.94 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL05A475MQ5NRNC"
-			(at 27.94 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 27.94 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C307423"
-			(at 27.94 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Package" "0402"
-			(at 31.115 171.45 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Voltage" "6.3V"
-			(at 31.115 173.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "9dd6b745-2fcf-414c-bb1d-bd67152201b4")
-		)
-		(pin "2"
-			(uuid "8d181893-2d85-49f4-8a33-2ead518d11f0")
-		)
-		(instances
-			(project "USB-LiDAR-VL53L9"
-				(path "/0f9f719d-09f7-46af-8a48-5c79f273809d/696fdcf3-741a-4bae-9ce5-b5a25630068d"
-					(reference "C12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
 		(at 140.97 171.45 0)
 		(mirror y)
 		(unit 1)
@@ -12638,6 +12836,115 @@
 			(project "USB-LiDAR-VL53L9"
 				(path "/0f9f719d-09f7-46af-8a48-5c79f273809d/696fdcf3-741a-4bae-9ce5-b5a25630068d"
 					(reference "#PWR030")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 41.91 74.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "e97593ad-97d1-41a0-9035-c4673780206e")
+		(property "Reference" "TP3"
+			(at 41.91 66.675 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 41.91 69.215 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "USB-LiDAR-VL53L9:TestPoint_Pad_D0.8mm"
+			(at 46.99 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 46.99 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Test Point"
+			(at 41.91 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 41.91 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 41.91 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" ""
+			(at 41.91 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a6264b55-d8c0-4c75-828b-4c647b60f756")
+		)
+		(instances
+			(project "USB-LiDAR-VL53L9"
+				(path "/0f9f719d-09f7-46af-8a48-5c79f273809d/696fdcf3-741a-4bae-9ce5-b5a25630068d"
+					(reference "TP3")
 					(unit 1)
 				)
 			)

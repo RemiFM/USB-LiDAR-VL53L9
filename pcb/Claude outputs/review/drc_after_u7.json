@@ -1,0 +1,29 @@
+** Drc report for USB-LiDAR-VL53L9.kicad_pcb **
+** Created on 2026-12-21T22:43:56 **
+** Report includes: Errors, Warnings **
+
+** Found 3 DRC violations **
+[clearance]: Clearance violation ( clearance 0.1500 mm; actual 0.1000 mm)
+    Local override; error
+    @(81.5000 mm, 40.7500 mm): Via [GND] on L1.Top - L6.Bot
+    @(80.1000 mm, 42.9278 mm): Track [+1V8] on L6.Bot, length 3.0799 mm
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(65.0000 mm, 42.6100 mm): Polygon of U3 on F.Silkscreen
+    @(65.0000 mm, 42.2500 mm): Pad 1 [+3V3] of C10 on L1.Top
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(84.2500 mm, 40.7500 mm): Via [+1V8] on L1.Top - L6.Bot
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

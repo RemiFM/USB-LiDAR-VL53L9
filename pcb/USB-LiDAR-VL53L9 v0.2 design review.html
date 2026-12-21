@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>USB-LiDAR-VL53L9 v0.2 design review</title>
+<meta name="claude:search" content="Interactive schematic and PCB layout review of a small USB-C LiDAR board with a VL53L9 time-of-flight sensor, an STM32C5 microcontroller and an IMU. Findings are sorted by severity, can be filtered by sheet or layout and by new versus carried over, searched, ticked off as resolved and copied as text. Looks like an engineering design-review report with a severity bar and finding cards.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d0e18);--ink:light-dark(#14110f,#ecebf2);--mute:light-dark(#5b6070,#a3a7b8);--line:light-dark(#e3e5ec,#262838);--panel:light-dark(#f5f6f9,#151726);--blue:light-dark(#1d2bd8,#8d97ff);--crit:light-dark(#c8102e,#ff5a6e);--major:light-dark(#c25e00,#ffa34d);--minor:light-dark(#1d2bd8,#8d97ff);--verify:light-dark(#5b6070,#a3a7b8);--ok:light-dark(#0f7b4b,#5fd39a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Spectral,Georgia,serif;font-weight:600;line-height:1.05;margin:0}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+code{font:14px/1.4 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.scroll{overflow-x:auto}
+button,select,input{font:inherit;font-size:16px;color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#top{border-bottom:1px solid var(--line)}
+#top .meta{color:var(--mute);font-size:15px;margin:0 0 14px}
+#top h1{font-size:clamp(32px,5vw,50px);max-width:22ch}
+#top .lede{max-width:70ch;margin:18px 0 0;font-size:17px}
+#sevbar{display:flex;height:64px;margin:30px 0 12px;border-radius:4px;overflow:hidden}
+#sevbar button{border:0;cursor:pointer;color:#fff;font-weight:600;display:flex;align-items:flex-end;padding:8px 10px;min-width:44px;font-size:15px;text-align:start}
+#sevbar button[aria-pressed=false]{opacity:.35}
+#legend{display:flex;flex-wrap:wrap;gap:6px 22px;color:var(--mute);font-size:15px}
+#legend b{color:var(--ink)}
+</style>
+<header id="top" class="band">
+ <div class="wrap">
+  <p class="meta">USB-LiDAR-VL53L9 · rev PBBA (v0.2) · 5 sheets, 77 parts · 30 × 30 mm, 6 layers · KiCad 10.0.6 · reviewed 21 December 2026, updated the same evening</p>
+  <h1 id="headline">Design review: schematic and layout</h1>
+  <p class="lede">The schematic passes ERC with no errors or warnings, and the board is fully routed. Since the first pass of this review, the U5 pinout has been confirmed, TP1 and two new test points are on the board, the floating copper is gone, and the MCU's exposed pad has five ground vias. Nothing major is left. DRC is clean. The only open layout item is the +1V8 tracks on the power layer, plus four checks on the built board, including U7's temperature.</p>
+  <div id="sevbar" role="group" aria-label="Filter by severity"></div>
+  <div id="legend"></div>
+ </div>
+</header>
+
+<style>
+#ctl{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding-block:12px}
+#ctl .wrap{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+#ctl input,#ctl select{height:44px;border:1px solid var(--line);border-radius:6px;background:var(--panel);padding:0 12px}
+#q{flex:1 1 220px}
+#sheet,#origin{flex:0 1 230px}
+#ctl label{display:flex;gap:8px;align-items:center;min-height:44px;font-size:15px}
+#ctl input[type=checkbox]{width:20px;height:20px}
+#copy{height:44px;border:1px solid var(--blue);background:var(--blue);color:#fff;border-radius:6px;padding:0 16px;cursor:pointer;font-weight:600}
+#count{color:var(--mute);font-size:15px;flex-basis:100%}
+@media(max-width:900px){#ctl{position:static}}
+</style>
+<nav id="ctl" class="band" aria-label="Filters">
+ <div class="wrap">
+  <input id="q" type="search" placeholder="Search refs, parts, nets…" aria-label="Search findings">
+  <select id="sheet" aria-label="Filter by area"><option value="">Schematic and layout</option></select>
+  <select id="origin" aria-label="Filter by origin"><option value="">New and carried over</option><option value="new">New in this review</option><option value="old">Still open from v0.2 review</option></select>
+  <label><input id="hideDone" type="checkbox"> Hide resolved</label>
+  <button id="copy" type="button">Copy list</button>
+  <span id="count" aria-live="polite"></span>
+ </div>
+</nav>
+
+<style>
+#list{display:grid;gap:18px}
+.f{border-top:4px solid var(--c);background:var(--panel);padding:18px 20px 20px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px}
+.f.done{opacity:.5}
+.f h2{font-size:clamp(21px,2.4vw,26px);grid-column:1}
+.f .tag{grid-column:1;display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;color:var(--mute);margin-bottom:6px}
+.f .tag .s{color:var(--c);font-weight:600}
+.f .chk{grid-column:2;grid-row:1/3;display:flex;gap:8px;align-items:center;min-height:44px;font-size:14px;color:var(--mute);cursor:pointer}
+.f .chk input{width:20px;height:20px}
+.f .body{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:6px 28px}
+.f .body p{margin:6px 0 0;max-width:70ch}
+.f .body b{display:block;font-size:14px;color:var(--mute);font-weight:600;margin-top:6px}
+.f .refs{grid-column:1/-1;font-size:14px;color:var(--mute);margin-top:6px}
+#empty{display:none;color:var(--mute);padding:40px 0}
+</style>
+<main class="band">
+ <div class="wrap">
+  <div id="list"></div>
+  <p id="empty">No findings match these filters.</p>
+ </div>
+</main>
+
+<style>
+.okband{background:var(--panel);border-top:1px solid var(--line)}
+.okband h2{font-size:clamp(26px,3vw,36px);margin-bottom:8px}
+.okband > .wrap > p{max-width:70ch;color:var(--mute);margin:0 0 18px}
+.okl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:4px 32px;margin:0;padding:0;list-style:none}
+.okl li{padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.okl li b{font-weight:600}
+#fixed li b{color:var(--ok)}
+</style>
+<section id="fixedsec" class="band okband">
+ <div class="wrap">
+  <h2>Fixed or closed</h2>
+  <p>These items, from <code>schematic_review_v0.2.md</code> and from the first pass of this review, were checked in the current schematic and board and are closed.</p>
+  <ul id="fixed" class="okl"></ul>
+ </div>
+</section>
+
+<section id="ok" class="band okband" style="background:var(--bg)">
+ <div class="wrap">
+  <h2>Checked and found correct</h2>
+  <p>These connections, values and layout details were verified against the netlist, the board file and the datasheets, so they don't need another look unless the design changes.</p>
+  <ul id="okl" class="okl"></ul>
+ </div>
+</section>
+
+<style>
+#how{border-top:1px solid var(--line)}
+#how h2{font-size:clamp(26px,3vw,36px);margin-bottom:14px}
+#how .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:8px 40px}
+#how p,#how li{max-width:70ch;font-size:15px}
+#how ul{padding-left:1.1em;margin:6px 0}
+#how a{color:var(--blue)}
+</style>
+<section id="how" class="band">
+ <div class="wrap">
+  <h2>How this review was done</h2>
+  <div class="cols">
+   <div>
+    <p><b>Schematic.</b> ERC and the netlist and BOM exports were run with KiCad 10.0.6 on the saved schematic. Every net was read pin by pin, and the open items from the v0.2 schematic review were re-checked one by one.</p>
+    <p><b>Layout.</b> DRC was run on the saved board with the schematic-parity check, without refilling zones, so the board open in KiCad was not changed. The stackup, net classes, custom rules, footprint placement, track widths, vias and zone fills were read from the <code>.kicad_pcb</code> file. Reference-plane coverage was computed by overlaying every track on the zone fills of the adjacent plane layer.</p>
+    <p><b>Left alone on purpose.</b> The J2/J4 courtyard overlap and J4's pads inside J2's courtyard (you only fit one of them), the hidden reference designators, and TRIGGER_OUT's short hop on the power layer, which you approved.</p>
+    <p><b>Update, 21 December evening.</b> The schematic and board were read again after your changes. The L3 reroute, the C27 move, the three new EP vias, the placement of the 0603 capacitors, the C32 move, the U7 nudge and the fifth EP via were written straight into the <code>.kicad_pcb</code> file, and DRC was rerun with zones refilled for the check (the fills saved in the file are not refilled yet).</p><p><b>Files written.</b> The netlist, BOM and the DRC reports (<code>drc.json</code>, <code>drc_after_ep_via.json</code> and <code>drc_after_4_ep_vias.json</code>, <code>drc_after_0603.json</code>, <code>drc_after_nrst.json</code>, <code>drc_after_u7.json</code>, <code>drc_after_ep5.json</code>) are in <code>Claude outputs/review/</code>. Each DRC run also rewrote <code>USB-LiDAR-VL53L9_drc_violations.json</code> in the project folder.</p>
+   </div>
+   <div>
+    <p><b>Datasheets and references used</b></p>
+    <ul>
+     <li><a href="https://www.st.com/resource/en/datasheet/vl53l9cx.pdf">ST VL53L9CX datasheet</a></li>
+     <li><a href="https://www.st.com/resource/en/application_note/an6274-getting-started-with-stm32c5-mcu-hardware-development-stmicroelectronics.pdf">ST AN6274, getting started with STM32C5 hardware</a></li>
+     <li><a href="https://www.st.com/en/microcontrollers-microprocessors/stm32c552ke.html">ST STM32C552KE product page</a></li>
+     <li><a href="https://atta.szlcsc.com/upload/public/pdf/source/20221014/57C029ED85C62C4300C9365D925B6B38.pdf">SGMICRO SGM6013 datasheet (LCSC copy)</a></li>
+     <li><a href="https://jlcpcb.com/partdetail/SGMICRO-SGM6013_3_3YTN5GTR/C2908141">JLCPCB part C2908141 (SGM6013-3.3)</a></li>
+     <li><a href="https://www.lcsc.com/product-detail/dc-dc-converters_texas-instruments-lm3671mfx-3-3-nopb_C477918.html">LCSC LM3671MFX-3.3 page, listing the SGM6013 as a "similar" alternative</a></li>
+     <li><a href="https://www.ti.com/document-viewer/LM3670/datasheet/connection_diagram">TI LM3670 pin functions</a></li>
+     <li>Earlier review: <code>schematic_review_v0.2.md</code> in the project folder</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<script>
+{
+const S={critical:{n:'Critical',c:'var(--crit)',d:'could destroy the board or stop it working'},major:{n:'Major',c:'var(--major)',d:'fix before ordering'},minor:{n:'Minor',c:'var(--minor)',d:'robustness or good practice'},verify:{n:'Verify',c:'var(--verify)',d:'measure or confirm on the built board'}};
+const AREAS=['[2] Microcontroller & USB','[3] Power','[4] LiDAR sensor','[5] IMU sensor','Layout','All sheets'];
+const F=[
+{id:'l4-1v8',sev:'minor',old:0,sheet:'Layout',title:'+1V8 tracks on L4 cut the 3.3 V plane under signals routed on L3',refs:'+1V8: 44.8 mm of 0.2 mm track on L4 (In3.Cu); L3 nets SPI_MOSI, SPI_MISO, SWDIO, SWDCLK, SWO, IMU_INT1, LIDAR_SYNC',
+what:'In this stackup, L3 is 0.1 mm from L4 but 0.535 mm from the L2 ground, so L4 is the reference plane for L3 traces. The +1V8 tracks (and the short TRIGGER_OUT hop) cut slots through the L4 3V3 plane, and L3 traces cross them, each over 0.5–1.9 mm with no copper underneath. Return current has to detour around each slot. With slow SPI and SWD edges this is unlikely to fail, but it adds crosstalk and emissions.',
+fix:'Make +1V8 a pour region on L4 instead of tracks, or route it on L1/L6 near U8. At least avoid crossing the slots with SPI_SCK and SPI_MOSI. A 100 nF capacitor from 3V3 to GND next to each crossing also helps.'},
+{id:'u7-heat',sev:'verify',old:1,sheet:'Layout',title:'Check how warm the 1.2 V LDO runs next to the sensor',refs:'U7 RT9013-12 on L6 at (74.34, 51.4); U1 bottom pad row at y = 46.64 on L1',
+what:'U7 drops 3.3 V to 1.2 V, so it dissipates 2.1 V × the sensor\'s DVDD current. That could reach about 0.25 W if DVDD draws around 120 mA. On 21 December U7 was moved 1.2 mm away from the sensor, to about 3.4 mm from its pads. No larger free area exists on either side of the board: the corners are mounting-hole keepouts and everything else is in use.',
+fix:'On v0.1 or v0.2, measure the DVDD current or U7\'s temperature while streaming. If U7 runs warm, feed its input from +1V8 instead of +3V3. That cuts U7\'s heat by about 70 % and moves it to U8, about 4 mm from the sensor\'s edge.'},
+{id:'imu-heat',sev:'verify',old:0,sheet:'[5] IMU sensor',title:'The IMU sits directly under the LiDAR, so check gyro drift while streaming',refs:'U6 LSM6DSV16X on L6 at (74.0, 44.25), under U1\'s thermal pads',
+what:'Sharing a centre with the sensor is good for aligning their frames, but U6 sits under the VL53L9\'s heat source. The gyro and accelerometer offsets drift with temperature, so they will move as the sensor warms up after streaming starts.',
+fix:'On v0.2, log the IMU\'s temperature and gyro bias from cold start through ten minutes of streaming. If the drift matters, add temperature compensation in firmware, or move U6 off-centre in v0.3.'},
+{id:'i3c-pu',sev:'verify',old:1,sheet:'[4] LiDAR sensor',title:'Measure the I3C low level with the 1 kΩ pull-ups',refs:'R1, R3 (1 kΩ to +1V8), R5, R6 (1 kΩ to +3V3), U2 LSF0102',
+what:'This is item 4 from the v0.2 review, kept as a bench check. The analysis says the risk is low.',
+fix:'Probe SDA at U2 pin 6 during a 12 MHz I3C read. Below about 0.4 V, keep 1 kΩ. Above about 0.6 V, go back to 2.2 kΩ for R1/R3.'},
+{id:'b5819',sev:'verify',old:1,sheet:'[3] Power',title:'Check the B5819WS forward drop and the input headroom',refs:'D7, D8 B5819WS (GOODWORK); FB1; U5 VIN',
+what:'The OR-ing fix was done as planned. Forward voltage and power ratings vary between B5819WS makers, and the worst-case headroom at the buck input was about 3.95 V.',
+fix:'Check the GOODWORK datasheet for Vf at 0.6 A. On the board, measure U5 VIN at full ranging load on a 4.75 V supply, and the hot-plug overshoot on both inputs (the SGM6013\'s absolute maximum is 6 V).'}
+];
+const FIXED=[
+['SWD access (blocker 1)','J4 6-pin 1.27 mm header (DNP) carries 3V3, SWDIO, SWDCLK, SWO, NRST and GND, and C32 100 nF is back on NRST. Only TP1 is missing on the board (see above).'],
+['OR-ing diodes (item 3)','D1 BAT54C replaced by D7/D8 B5819WS, one per input, with FB1 after the common cathode node +5V_RAW, and the ESD diodes kept before the Schottkys.'],
+['ERC power flags (item 12)','ERC now reports 0 errors and 0 warnings.'],
+['D2 part number (item 13)','The XL-1608SURC-06 part number no longer has leading spaces in the BOM.'],
+['U5 pinout (blocker 2)','Confirmed by you on 21 December: U5 stays SGM6013-3.3 with pins 1 VIN, 2 GND, 3 EN, 4 FB, 5 SW.'],
+['BOOT0 test point','TP1 (BOOT0) is now on the board at (68.5, 37.0) on L6, next to new test points TP2 (+3V3) and TP3 (GND), so BOOT0 can be bridged to 3.3 V. The DRC parity check no longer reports it missing.'],
+['5 V input capacitance (item 7)','C23 is DNP in the schematic, leaving C15 10 µF + C13 100 nF on +5V. The board still needs syncing (see above).'],
+['MCU exposed-pad ground','U3\'s exposed pad now has five 0.6/0.3 mm GND vias, at least 0.6 mm apart: (62.725, 45.975), (62.7, 46.725), (63.2, 46.35), (63.225, 47.05) and (64.6, 45.4). That is the most standard-size vias that fit while U11, C27, R4 and R18 sit under the pad on L6. To make room, the five L3 traces that ran under the pad go around its top edge at the same lengths, and C27 moved 0.75 mm left.'],
+['C4, C5 and C12 in 0603','Placed on 21 December. C4 stays on L1 next to AVDD, with U9 moved 0.35 mm up and a few vias shifted. C5 sits under the sensor on L6, and C12 moved to L6 under the MCU\'s top-left corner, on the +3V3 via that feeds the plane. DRC is clean apart from the intentional J2/J4 overlap and C10\'s silkscreen.'],
+['H1 keepout via and C23','The +3V3 via is out of the H1 keepout and C23 is DNP on the board; DRC no longer reports either.'],
+['LIDAR_SYNC note (item 9)','A text box on the Microcontroller sheet now says PA3 must be open-drain, pulled up to 1.8 V.'],
+['NRST capacitor','C32 moved from the J4 end of the reset line to L6 at (63.1, 40.7), next to the ~RESET via of U3 pin 4. The path from capacitor to pin is now about 2.6 mm, through one via, instead of 20 mm. Its ground goes to the GND via at (61.6, 41.5), and J4 pin 6 got its own GND via where C32 used to be.'],
+['4.7 µF capacitor value','C4, C5 and C12 are now CL10A475KA8NQNC (4.7 µF 25 V X5R 0603), replacing the 4.7 nF part. C5 and C12 were placed again on L6 at the same spots as before.'],
+['Title block date (item 13)','All sheets now carry 21 December 2026.'],
+['VBUS and +5V_EXT ESD diodes (item 6)','Closed after review: the PESD5V0S1UL breaks down at 6.4 V minimum, so 5.25–5.5 V on VBUS stays well below conduction and only adds a little leakage. The earlier PESD5V0S1ULS suggestion has identical ratings and was withdrawn; the PESD5V0S1ULD (5.5 V stand-off) is an option if a paper rating above 5.5 V is wanted.'],
+['LCSC numbers of the 4.7 µF capacitors','C4, C5 and C12 now carry LCSC C69335, which matches CL10A475KA8NQNC (4.7 µF 25 V X5R 0603, a JLCPCB extended part). Distributors mark this part "not recommended for new designs", so keep an alternative in mind for later revisions.'],
+['VBUS sensing','Closed by decision: no hardware VBUS sense. Firmware handles the J2-powered case. Without a sense line, an unplugged cable looks like a USB suspend, and the D+ pull-up stays on while no host is attached.'],
+['MCU exposed-pad paste','U3\'s exposed pad no longer carries paste itself. Nine filled 0.9 × 0.9 mm F.Paste windows at 1.2 mm pitch now cover about 56 % of the pad, and the board has picked up the change. The five GND vias sit under or at the edge of windows, so ask the fab for filled and capped (or at least plugged) vias in that pad.'],
+['VL53L9 thermal-pad mask','U1\'s footprint now has one 7.1 × 2.7 mm solder-mask opening over the 12 central GND pads, as ST recommends, and keeps paste per pad.'],
+['Floating copper islands','Island removal on the gnd_local zone is set to Always, and DRC reports no isolated copper.'],
+['VL53L9 thermal vias','Closed by decision: ST\'s VL53L9 evaluation kit has no vias in the central pads either, so the land pattern stays as it is.']
+];
+const OK=[
+['Level shifters','U11 (XSHUT) and U13 (AP_CLK) have VCCA = 1.8 V and VCCB = 3.3 V; U12 (INTR) is the other way round; DIR is grounded on all three, so data flows B → A in the right direction for each. R18 holds XSHUT low (sensor off) until the MCU drives it.'],
+['I3C translator','LSF0102: VREF_A = +1V8 and VREF_B/EN = 200 kΩ to +3V3, with 1 kΩ pull-ups on both sides.'],
+['VL53L9 connections','RSVD1 and RSVD2 are left open, as the datasheet says. The unused MIPI pins are open. Rails are VBAT 3.3 V, AVDD 2.8 V, DVDD 1.2 V and IOVDD 1.8 V, all inside the datasheet ranges. AP_CLK is driven rail-to-rail at 1.8 V, which meets the 0.9 × IOVDD input-high level.'],
+['VL53L9 decoupling placement','C1/C2 sit about 2 mm from the VBAT pads, C4 and C3 sit within 1.5 mm of E6/E7 and E8, and C5 is 2 mm from the DVDD pad on L6.'],
+['STM32C5 supply pins','VDD (pins 1 and 17) and VREF+ (pin 5) each have a 100 nF within about 1–1.5 mm, plus C12 4.7 µF bulk and C8 2.2 µF on VCAP. That matches AN6274.'],
+['Crystal','Y1 is 9 pF load with 10 pF capacitors. Only GND is underneath on L2. U13 on L6 is shielded by both ground planes.'],
+['USB data pair','On L1 over a solid L2 ground: 18.4 mm each (matched), no vias, 0.154 mm traces with a 0.2 mm gap. That is about 90 Ω by the usual microstrip formula, and it only needs to carry full-speed USB. ESD U4 sits between the connector and the MCU; CC1/CC2 have 5.1 kΩ to GND.'],
+['Buck layout','C15/C23 GND is about 2 mm from U5 GND, with a via under U5. The SW node is 2.4 mm at 0.6 mm wide, and C16 sits at L1\'s output.'],
+['Connector protection','D4 is at J1 VBUS, and D6 and U10 are next to J2, with 330 Ω series resistors on the J2 signals.'],
+['IMU','SPI with CS pulled up (R9), so it can\'t start in I2C mode; SDx/SCx grounded and the aux pins open, as the datasheet allows; 100 nF + 1 µF + 100 nF decoupling.'],
+['LDOs','RT9013 EN tied to IN, 1 µF on input and output for each; U9 drops only 0.5 V.'],
+['Planes and fab','L2 and L5 are solid GND with no tracks, and L4 is a 3V3 plane. Minimum 0.1 mm track and gap, 0.45/0.2 mm signal vias and 0.6/0.3 mm power vias, all through-hole, within standard 6-layer capability.'],
+['DRC','No clearance, width, hole or unrouted errors. DRC reports no violations at all (zones refilled for the check); the J2/J4 overlap is excluded in the DRC settings.']
+];
+const $=s=>document.querySelector(s);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let done={};try{done=JSON.parse(localStorage.getItem('lidar-v02-done')||'{}')}catch(e){}
+const on={critical:true,major:true,minor:true,verify:true};
+const save=()=>{try{localStorage.setItem('lidar-v02-done',JSON.stringify(done))}catch(e){}};
+const cnt=k=>F.filter(f=>f.sev===k).length;
+$('#sevbar').innerHTML=Object.keys(S).filter(k=>cnt(k)).map(k=>`<button type="button" data-k="${k}" aria-pressed="true" style="background:${S[k].c};flex:${cnt(k)}">${cnt(k)}</button>`).join('');
+$('#legend').innerHTML=Object.keys(S).filter(k=>cnt(k)).map(k=>`<span><b style="color:${S[k].c}">${cnt(k)} ${S[k].n.toLowerCase()}</b>: ${S[k].d}</span>`).join('');
+$('#headline').textContent=!cnt('critical')&&!cnt('major')?'No critical or major issues left in v0.2':cnt('critical')?`${cnt('critical')} critical and ${cnt('major')} major issues to fix before ordering v0.2`:`No critical issues left, ${cnt('major')} major to fix before ordering v0.2`;
+AREAS.filter(a=>F.some(f=>f.sheet===a)).forEach(s=>{const o=document.createElement('option');o.value=s;o.textContent=s;$('#sheet').append(o)});
+$('#okl').innerHTML=OK.map(([a,b])=>`<li><b>${esc(a)}.</b> ${esc(b)}</li>`).join('');
+$('#fixed').innerHTML=FIXED.map(([a,b])=>`<li><b>${esc(a)}.</b> ${esc(b)}</li>`).join('');
+const org=f=>f.old?'Open since v0.2 review':'New';
+const vis=()=>{const q=$('#q').value.trim().toLowerCase(),sh=$('#sheet').value,og=$('#origin').value,hd=$('#hideDone').checked;
+ return F.filter(f=>on[f.sev]&&(!sh||f.sheet===sh)&&(!og||(og==='old')===!!f.old)&&(!hd||!done[f.id])&&(!q||[f.title,f.refs,f.what,f.fix,f.sheet].join(' ').toLowerCase().includes(q)))};
+const draw=()=>{const v=vis();
+ $('#list').innerHTML=v.map(f=>`<article class="f${done[f.id]?' done':''}" style="--c:${S[f.sev].c}" id="f-${f.id}">
+ <div class="tag"><span class="s">${S[f.sev].n}</span><span>${esc(f.sheet)}</span><span>${org(f)}</span></div>
+ <h2>${esc(f.title)}</h2>
+ <label class="chk"><input type="checkbox" data-id="${f.id}" id="d-${f.id}" ${done[f.id]?'checked':''}> Resolved</label>
+ <div class="body"><div><b>What's wrong</b><p>${esc(f.what)}</p></div><div><b>Fix</b><p>${esc(f.fix)}</p></div></div>
+ <div class="refs">${esc(f.refs)}</div></article>`).join('');
+ $('#empty').style.display=v.length?'none':'block';
+ const nd=F.filter(f=>done[f.id]).length;
+ $('#count').textContent=`Showing ${v.length} of ${F.length} findings · ${nd} resolved`};
+$('#sevbar').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k;on[k]=!on[k];b.setAttribute('aria-pressed',on[k]);draw()});
+$('#list').addEventListener('change',e=>{const id=e.target.dataset.id;if(!id)return;if(e.target.checked)done[id]=1;else delete done[id];save();draw()});
+['#q','#sheet','#origin','#hideDone'].forEach(s=>$(s).addEventListener('input',draw));
+$('#copy').addEventListener('click',async()=>{const t=vis().map(f=>`[${S[f.sev].n}] ${f.title} (${f.sheet}, ${org(f)})\nRefs: ${f.refs}\nWhat: ${f.what}\nFix: ${f.fix}`).join('\n\n');
+ try{await navigator.clipboard.writeText(t);$('#copy').textContent='Copied'}catch(e){$('#copy').textContent='Copy blocked'}setTimeout(()=>$('#copy').textContent='Copy list',1800)});
+addEventListener('claude:export',e=>e.detail.setRows('#list',F.map(f=>({Severity:S[f.sev].n,Area:f.sheet,Origin:org(f),Finding:f.title,Refs:f.refs,What:f.what,Fix:f.fix,Resolved:done[f.id]?'yes':'no'}))));
+draw();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+** Drc report for USB-LiDAR-VL53L9.kicad_pcb **
+** Created on 2026-12-21T21:27:38 **
+** Report includes: Errors, Warnings **
+
+** Found 9 DRC violations **
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(74.0000 mm, 30.5000 mm): Footprint J4
+    @(74.0000 mm, 29.7500 mm): Footprint J2
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(77.1750 mm, 30.5000 mm): PTH pad 1 [+3V3] of J4
+    @(74.0000 mm, 29.7500 mm): Footprint J2
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(75.9050 mm, 30.5000 mm): PTH pad 2 [/[2] Microcontroller/SWDIO] of J4
+    @(74.0000 mm, 29.7500 mm): Footprint J2
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(74.6350 mm, 30.5000 mm): PTH pad 3 [/[2] Microcontroller/SWDCLK] of J4
+    @(74.0000 mm, 29.7500 mm): Footprint J2
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(73.3650 mm, 30.5000 mm): PTH pad 4 [/[2] Microcontroller/SWO] of J4
+    @(74.0000 mm, 29.7500 mm): Footprint J2
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(72.0950 mm, 30.5000 mm): PTH pad 5 [/[2] Microcontroller/~{RESET}] of J4
+    @(74.0000 mm, 29.7500 mm): Footprint J2
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(70.8250 mm, 30.5000 mm): PTH pad 6 [GND] of J4
+    @(74.0000 mm, 29.7500 mm): Footprint J2
+[items_not_allowed]: Items not allowed (keepout area 'H1')
+    Rule: keepout area 'H1'; error
+    @(86.2500 mm, 35.2500 mm): Via [+3V3] on L1.Top - L6.Bot
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(65.0000 mm, 42.6100 mm): Polygon of U3 on F.Silkscreen
+    @(65.0000 mm, 42.2500 mm): Pad 1 [+3V3] of C10 on L1.Top
+
+** Found 0 unconnected pads **
+
+** Found 1 Footprint errors **
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Do not populate' settings differ
+    Local override; warning
+    @(86.5000 mm, 47.2500 mm): Footprint C23
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
