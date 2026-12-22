@@ -3020,7 +3020,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "0844e117-34dc-4f24-ade1-c34afbecaecb")
 		(property "Reference" "C23"
 			(at 59.055 81.28 0)
@@ -4991,7 +4991,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "6ee17470-900b-4fcd-8351-9ee12609eb35")
 		(property "Reference" "C13"
 			(at 46.355 81.28 0)

@@ -12,7 +12,7 @@
 > - Minimal, 3D-printable enclosure
 
 <p align="center">
-  <img src="doc/render.png" alt="PCB render" width="40%">
+  <img src="doc/render2.png" alt="PCB render" width="40%">
   <img src="doc/assembly.jpg" alt="Assembled USB-LiDAR-VL53L9 PCB" width="48%">
 </p>
 
