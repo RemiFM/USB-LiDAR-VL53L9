@@ -20,6 +20,9 @@ export const TURBO_LUT: Uint8Array = (() => {
   return lut;
 })();
 
+/** Black to white, for IR images. Same layout as TURBO_LUT. */
+export const GRAY_LUT: Uint8Array = Uint8Array.from({ length: 256 * 3 }, (_, i) => Math.floor(i / 3));
+
 /** Robust display range: 2nd..98th percentile of the finite values. */
 export function autoRange(values: Float32Array): [number, number] {
   const v: number[] = [];
