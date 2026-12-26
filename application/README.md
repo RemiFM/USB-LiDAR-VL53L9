@@ -37,12 +37,18 @@ plays a recording (optionally `&tab=cloud|depth|top`).
   streams, fast on a LiDAR error.
 - **LiDAR card**: **3D** point cloud (orbit with the mouse, *Reset view* refits),
   **Depth map** (hover a zone for its values; *Smooth* interpolates between valid
-  zones with soft edges, off = one sharp cell per zone) and **Top view** (bird's-eye with
+  zones with soft edges, off = one sharp cell per zone; *IR view* shows the
+  infrared image instead, see below) and **Top view** (bird's-eye with
   range rings and the field of view). Colour by depth or reflectance, **Max range**
   (hides everything further away in all views; depth colours then span 0 to that
   distance), ST's temporal filter, and **Level with IMU** (3D: rotates the
   cloud with the board orientation so the floor stays horizontal).
   *Re-init LiDAR* power-cycles and reconfigures the sensor.
+- **IR view** (Depth map tab): greyscale infrared image at the same 54×42 zones,
+  also where no valid depth was found. *signal* is the sensor's own IR light
+  reflected back (ST amplitude, log scale: nearby and reflective surfaces are
+  bright); *ambient* is background IR such as sunlight, mostly black indoors.
+  Works on existing session recordings too.
 - **Calibrate gyro**: runs automatically on the first 2 s after connecting
   (keep the board still), or on demand from the Orientation card.
 - **Reset yaw**: sets yaw back to 0. Roll/pitch are always measured against
@@ -121,14 +127,14 @@ src/
   processing/stats.ts       IMU rate, dropped samples
   processing/mounting.ts    IMU (bottom side) and LiDAR -> board frame
   processing/orientation.ts gyro calibration, Mahony filter, Euler angles
-  processing/lidar.ts       WASM wrapper: raw frame -> points, depth, reflectance
+  processing/lidar.ts       WASM wrapper: raw frame -> points, depth, reflectance, IR
   processing/wasm/          compiled vl53l9.wasm
   logging/recorder.ts       session .bin + IMU .csv recording
   logging/playback.ts       replay .bin (all packets) or .csv (IMU)
   ui/plots.ts               uPlot rolling plots
   ui/orientation3d.ts       Three.js board view
   ui/console.ts             device console
-  ui/colormap.ts            Turbo colour map
+  ui/colormap.ts            Turbo and greyscale colour maps
   ui/lidar/                 depth map, top view, point cloud
   main.ts                   wiring only
 wasm/                       C bridge, build script, vendored ST library

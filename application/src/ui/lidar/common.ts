@@ -1,5 +1,7 @@
 /** Shared settings for the LiDAR views. */
 export type ColorMode = 'depth' | 'reflectance';
+/** IR image: the sensor's own returned signal, or background IR light. */
+export type IrSource = 'signal' | 'ambient';
 
 export interface LidarViewSettings {
   colorMode: ColorMode;
@@ -11,6 +13,9 @@ export interface LidarViewSettings {
   mirrorV: boolean;
   /** Depth map: bilinear interpolation between valid zones instead of sharp cells. */
   smooth: boolean;
+  /** Depth map: show the greyscale IR image instead of depth / reflectance. */
+  ir: boolean;
+  irSource: IrSource;
 }
 
 /** True if zone i is valid and within the Max range setting. */
