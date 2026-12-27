@@ -31,6 +31,8 @@ The board comes with a browser app (Chrome/Edge, no installation besides Node.js
 | **IMU** | ST LSM6DSV16BX 6-axis IMU (LSM6DSV and LSM6DSV16X are footprint-compatible and also supported by the firmware) | [link](https://www.st.com/resource/en/datasheet/lsm6dsv16bx.pdf) |
 | **MCU** | ST STM32C552KEU6 (Cortex-M33, 144 MHz), USB Full-Speed device | [link](https://www.st.com/en/microcontrollers-microprocessors/stm32c5-series.html) |
 
+To trace the connections in the block diagram, open the [LiDAR schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2FRemiFM%2FUSB-LiDAR-VL53L9%2Fblob%2Fmain%2Fpcb%2Flidar.kicad_sch&view=schematic), [MCU schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2FRemiFM%2FUSB-LiDAR-VL53L9%2Fblob%2Fmain%2Fpcb%2FMCU.kicad_sch&view=schematic) and [PCB layout](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2FRemiFM%2FUSB-LiDAR-VL53L9%2Fblob%2Fmain%2Fpcb%2FUSB-LiDAR-VL53L9.kicad_pro&view=pcb) in your browser with ECAD Forge.
+
 ## Repository Contents
 
 | Folder | Contents |
