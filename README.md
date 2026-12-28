@@ -1,11 +1,9 @@
 # USB-C LiDAR Node (VL53L9)
 
-![Status](https://img.shields.io/badge/status-Validated-brightgreen?style=for-the-badge)
-
 <a href="https://ponca.io"><picture><source media="(max-width: 600px)" srcset="doc/launch-narrow.webp" width="100%"><img src="doc/launch-wide.webp" alt="USB-LiDAR-VL53L9 launches in January 2027. Sign up at ponca.io to get an email when it goes live." width="59.9%"></picture></a><a href="https://www.nextpcb.com"><picture><source media="(max-width: 600px)" srcset="doc/nextpcb-narrow.webp" width="100%"><img src="doc/nextpcb-wide.webp" alt="NextPCB is the manufacturing partner, helping out on the next hardware build." width="39.9%"></picture></a>
 
 > [!IMPORTANT]
-> **v0.2 in progress.** v0.2 is the validation revision before scaling up production. The main planned changes are:
+> **v0.2 is in manufacturing.** It is the validation revision before scaling up production. The main changes are:
 > - Alternative part selection, to minimize BOM cost
 > - Board size reduced from 34 × 30 mm to 30 × 30 mm
 > - JST GH expansion connector with trigger input, trigger output and UART
