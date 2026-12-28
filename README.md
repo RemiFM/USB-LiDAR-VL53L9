@@ -3,8 +3,8 @@
 ![Status](https://img.shields.io/badge/status-Validated-brightgreen?style=for-the-badge)
 
 <p align="center">
-  <a href="https://ponca.io"><img src="doc/card-launch.webp" alt="USB-LiDAR-VL53L9 is launching in January 2027. Sign up at ponca.io to get an email when it goes live." width="400"></a>
-  <a href="https://www.nextpcb.com"><picture><source media="(prefers-color-scheme: dark)" srcset="doc/card-nextpcb-dark.webp"><img src="doc/card-nextpcb-light.webp" alt="NextPCB is the manufacturing partner, helping out on the next hardware build." width="400"></picture></a>
+  <a href="https://ponca.io"><img src="doc/card-launch.webp" alt="USB-LiDAR-VL53L9 is launching in January 2027. Sign up at ponca.io to get an email when it goes live." width="360"></a>
+  <a href="https://www.nextpcb.com"><picture><source media="(prefers-color-scheme: dark)" srcset="doc/card-nextpcb-dark.webp"><img src="doc/card-nextpcb-light.webp" alt="NextPCB is the manufacturing partner, helping out on the next hardware build." width="360"></picture></a>
 </p>
 
 > [!IMPORTANT]
