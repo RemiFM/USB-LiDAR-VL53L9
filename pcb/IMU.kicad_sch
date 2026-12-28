@@ -809,28 +809,26 @@
 		)
 		(uuid "96354735-45c6-4408-8a04-003997b18b17")
 	)
-	(text_box "verify footprint"
+	(text_box ""
 		(exclude_from_sim no)
-		(at 127 125.73 0)
-		(size 20.32 8.89)
+		(at 186.69 195.58 0)
+		(size 16.51 2.54)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
-			(width 0)
+			(width -0.0001)
 			(type solid)
-			(color 192 96 0 1)
 		)
 		(fill
-			(type color)
-			(color 255 229 191 1)
+			(type none)
 		)
 		(effects
 			(font
-				(face "Ubuntu")
-				(size 2.032 2.032)
-				(color 72 72 72 1)
+				(size 1.27 1.27)
 			)
+			(justify left top)
+			(href "https://ponca.io")
 		)
-		(uuid "6c135c54-ef3b-46a4-9b3d-93f838128df1")
+		(uuid "baf8134c-9e13-4380-bb69-ac57be410dfd")
 	)
 	(junction
 		(at 135.89 115.57)

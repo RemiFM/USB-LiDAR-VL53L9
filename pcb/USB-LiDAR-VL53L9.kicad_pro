@@ -688,7 +688,7 @@
       "specctra_dsn": "",
       "vrml": ""
     },
-    "page_layout_descr_file": "/home/remi/.local/share/kicad/10.0/template/Ponca.kicad_wks"
+    "page_layout_descr_file": "kicad-embed://Ponca.kicad_wks"
   },
   "schematic": {
     "annotate_start_num": 0,
@@ -838,7 +838,7 @@
     "meta": {
       "version": 1
     },
-    "page_layout_descr_file": "/home/remi/.local/share/kicad/10.0/template/Ponca.kicad_wks",
+    "page_layout_descr_file": "kicad-embed://Ponca.kicad_wks",
     "plot_directory": "",
     "reuse_designators": true,
     "subpart_first_id": 65,
