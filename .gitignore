@@ -33,7 +33,10 @@ fp-info-cache
 *.xml
 *.csv
 # ...but keep the fabrication outputs
-!pcb/production/*.csv
+!pcb/production/**/*.csv
+
+# LibreOffice lock files
+.~lock.*#
 
 # Archived Backups (KiCad 6.0)
 **/*-backups/*.zip
@@ -46,3 +49,6 @@ fp-info-cache
 
 # Office/editor backups
 *.bkp
+
+# Local archive of the v0.1 design files (not tracked)
+pcb/v0.1/

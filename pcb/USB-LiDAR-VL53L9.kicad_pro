@@ -64,7 +64,7 @@
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 2,
-          "remove_islands": 2,
+          "remove_islands": 0,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
         }
@@ -78,7 +78,35 @@
       ],
       "drc_exclusions": [
         [
-          "courtyards_overlap|141775000|98955000|8ead8787-ea48-474e-988b-57f872a164da|adda37eb-17a6-45f4-93c0-5c6a71bc4e0a",
+          "courtyards_overlap|71957776|29930000|2c860cb5-e8c2-4ffb-a0e1-5b784f60b280|e5a6aeee-5701-4a7c-8d28-f5aeb81b2a98",
+          "OK"
+        ],
+        [
+          "pth_inside_courtyard|70825000|30500000|f78581af-52d5-4e6d-8de6-45ad2d095995|e5a6aeee-5701-4a7c-8d28-f5aeb81b2a98",
+          "OK"
+        ],
+        [
+          "pth_inside_courtyard|72095000|30500000|6c8928e2-7fbf-42ce-8c05-49debe8961d6|e5a6aeee-5701-4a7c-8d28-f5aeb81b2a98",
+          "OK"
+        ],
+        [
+          "pth_inside_courtyard|73365000|30500000|9c91ae89-c4ff-4442-ac5b-f07ebd32abb0|e5a6aeee-5701-4a7c-8d28-f5aeb81b2a98",
+          "OK"
+        ],
+        [
+          "pth_inside_courtyard|74635000|30500000|030b7953-6d3b-4a03-b643-e2b26e987be7|e5a6aeee-5701-4a7c-8d28-f5aeb81b2a98",
+          "OK"
+        ],
+        [
+          "pth_inside_courtyard|75905000|30500000|3ee2c319-4a95-4520-8265-62e434617ee2|e5a6aeee-5701-4a7c-8d28-f5aeb81b2a98",
+          "OK"
+        ],
+        [
+          "pth_inside_courtyard|77175000|30500000|54acaeeb-faec-4881-8d4f-9a0c74858eb6|e5a6aeee-5701-4a7c-8d28-f5aeb81b2a98",
+          "OK"
+        ],
+        [
+          "silk_over_copper|64861818|42420000|5b02a2a8-1d0b-4b54-b7b6-057e38ae1beb|bf3f0d19-f2dd-4fc6-8f99-aa6fb0e1b2ea",
           "OK"
         ]
       ],
@@ -153,20 +181,20 @@
         "max_error": 0.005,
         "min_clearance": 0.1,
         "min_connection": 0.1,
-        "min_copper_edge_clearance": 0.2,
+        "min_copper_edge_clearance": 0.25,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.25,
         "min_hole_to_hole": 0.25,
-        "min_microvia_diameter": 0.0,
-        "min_microvia_drill": 0.0,
+        "min_microvia_diameter": 0.2,
+        "min_microvia_drill": 0.1,
         "min_resolved_spokes": 2,
         "min_silk_clearance": 0.0,
-        "min_text_height": 1.0,
-        "min_text_thickness": 0.16,
-        "min_through_hole_diameter": 0.3,
+        "min_text_height": 0.8,
+        "min_text_thickness": 0.08,
+        "min_through_hole_diameter": 0.2,
         "min_track_width": 0.1,
-        "min_via_annular_width": 0.1,
-        "min_via_diameter": 0.5,
+        "min_via_annular_width": 0.125,
+        "min_via_diameter": 0.45,
         "solder_mask_to_copper_clearance": 0.005,
         "use_height_for_length_calcs": true
       },
@@ -182,7 +210,7 @@
       "teardrop_parameters": [
         {
           "td_allow_use_two_tracks": true,
-          "td_curve_segcount": 0,
+          "td_curve_segcount": 1,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -193,7 +221,7 @@
         },
         {
           "td_allow_use_two_tracks": true,
-          "td_curve_segcount": 0,
+          "td_curve_segcount": 1,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -204,7 +232,7 @@
         },
         {
           "td_allow_use_two_tracks": true,
-          "td_curve_segcount": 0,
+          "td_curve_segcount": 1,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -215,7 +243,9 @@
         }
       ],
       "track_widths": [
-        0.0
+        0.0,
+        0.15,
+        0.2
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -247,6 +277,10 @@
         {
           "diameter": 0.0,
           "drill": 0.0
+        },
+        {
+          "diameter": 0.6,
+          "drill": 0.3
         }
       ],
       "zones_allow_external_fillets": true
@@ -258,7 +292,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "PBBA (v0.2)"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -466,7 +500,7 @@
       "field_name_whitespace": "warning",
       "footprint_filter": "ignore",
       "footprint_link_issues": "warning",
-      "four_way_junction": "warning",
+      "four_way_junction": "ignore",
       "ground_pin_not_ground": "warning",
       "hier_label_mismatch": "error",
       "isolated_pin_label": "warning",
@@ -484,7 +518,7 @@
       "no_connect_dangling": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
-      "pin_to_pin": "error",
+      "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
       "similar_label_and_power": "warning",
@@ -503,11 +537,9 @@
   },
   "libraries": {
     "pinned_footprint_libs": [
-      "USB-LiDAR-VL53L9"
+      "easyeda"
     ],
-    "pinned_symbol_libs": [
-      "USB-LiDAR-VL53L9"
-    ]
+    "pinned_symbol_libs": []
   },
   "meta": {
     "filename": "USB-LiDAR-VL53L9.kicad_pro",
@@ -528,6 +560,39 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.15,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "name": "3V3",
+        "pcb_color": "rgb(221, 133, 0)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "GND",
+        "pcb_color": "rgb(72, 72, 72)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": ""
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.15,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 3,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.2,
         "tuning_profile": "",
         "via_diameter": 0.6,
@@ -535,11 +600,30 @@
         "wire_width": 6
       },
       {
-        "diff_pair_gap": 0.2,
-        "diff_pair_width": 0.1537,
-        "name": "USB",
+        "bus_width": 12,
+        "clearance": 0.1,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Signal",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
+        "priority": 4,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.1,
+        "tuning_profile": "",
+        "via_diameter": 0.45,
+        "via_drill": 0.2,
+        "wire_width": 6
+      },
+      {
+        "diff_pair_gap": 0.2,
+        "diff_pair_width": 0.154,
+        "name": "USB",
+        "pcb_color": "rgb(0, 132, 0)",
+        "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "tuning_profile": ""
       }
@@ -552,7 +636,47 @@
     "netclass_patterns": [
       {
         "netclass": "USB",
-        "pattern": "*/USB*"
+        "pattern": "*USB_D*"
+      },
+      {
+        "netclass": "GND",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "3V3",
+        "pattern": "+3V3"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+*"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "/*"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "Net-(D2-A)"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "Net-(D3-A)"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "Net-(J1-CC1)"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "Net-(J1-CC2)"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "Net-(U2-EN)"
       }
     ]
   },
@@ -564,7 +688,7 @@
       "specctra_dsn": "",
       "vrml": ""
     },
-    "page_layout_descr_file": ""
+    "page_layout_descr_file": "kicad-embed://Ponca.kicad_wks"
   },
   "schematic": {
     "annotate_start_num": 0,
@@ -572,38 +696,32 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "production/USB-LiDAR-VL53L9_BOM.csv",
+    "bom_export_filename": "/home/remi/Downloads/USB-LiDAR-VL53L9_v02.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
       "keep_line_breaks": false,
       "keep_tabs": false,
-      "name": "---",
+      "name": "CSV",
       "ref_delimiter": ",",
       "ref_range_delimiter": "",
-      "string_delimiter": ""
+      "string_delimiter": "\""
     },
     "bom_presets": [],
     "bom_settings": {
       "exclude_dnp": false,
       "fields_ordered": [
         {
-          "group_by": false,
-          "label": "#",
-          "name": "${ITEM_NUMBER}",
-          "show": false
+          "group_by": true,
+          "label": "MPN",
+          "name": "MPN",
+          "show": true
         },
         {
           "group_by": false,
-          "label": "Reference",
-          "name": "Reference",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Value",
-          "name": "Value",
-          "show": false
+          "label": "LCSC Part #",
+          "name": "LCSC Part #",
+          "show": true
         },
         {
           "group_by": false,
@@ -612,21 +730,27 @@
           "show": true
         },
         {
-          "group_by": true,
-          "label": "MPN",
-          "name": "SKU",
+          "group_by": false,
+          "label": "Reference",
+          "name": "Reference",
           "show": true
         },
         {
           "group_by": false,
-          "label": "Manufacturer",
-          "name": "Manufacturer",
+          "label": "Value",
+          "name": "Value",
           "show": true
         },
         {
           "group_by": false,
-          "label": "Digi-Key",
-          "name": "Digi-Key",
+          "label": "Datasheet",
+          "name": "Datasheet",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Footprint",
+          "name": "Footprint",
           "show": true
         },
         {
@@ -637,26 +761,32 @@
         },
         {
           "group_by": false,
-          "label": "Exclude from BOM",
-          "name": "${EXCLUDE_FROM_BOM}",
-          "show": false
-        },
-        {
-          "group_by": false,
           "label": "Exclude from Board",
           "name": "${EXCLUDE_FROM_BOARD}",
           "show": false
         },
         {
           "group_by": false,
-          "label": "Footprint",
-          "name": "Footprint",
+          "label": "Exclude from BOM",
+          "name": "${EXCLUDE_FROM_BOM}",
           "show": false
         },
         {
           "group_by": false,
-          "label": "Datasheet",
-          "name": "Datasheet",
+          "label": "Manufacturer",
+          "name": "Manufacturer",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Package",
+          "name": "Package",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Voltage",
+          "name": "Voltage",
           "show": false
         },
         {
@@ -664,14 +794,20 @@
           "label": "Description",
           "name": "Description",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
-      "include_excluded_from_bom": true,
+      "include_excluded_from_bom": false,
       "name": "",
       "sort_asc": true,
-      "sort_field": "${ITEM_NUMBER}"
+      "sort_field": "MPN"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,
@@ -702,7 +838,7 @@
     "meta": {
       "version": 1
     },
-    "page_layout_descr_file": "",
+    "page_layout_descr_file": "kicad-embed://Ponca.kicad_wks",
     "plot_directory": "",
     "reuse_designators": true,
     "subpart_first_id": 65,
@@ -710,33 +846,33 @@
     "top_level_sheets": [
       {
         "filename": "USB-LiDAR-VL53L9.kicad_sch",
-        "name": "USB-LiDAR-VL53L9",
-        "uuid": "f74f2218-c30e-45a2-93ff-09be1aef6a2e"
+        "name": "Root",
+        "uuid": "0f9f719d-09f7-46af-8a48-5c79f273809d"
       }
     ],
-    "used_designators": "",
+    "used_designators": "C5,C12,TP2-3",
     "variants": []
   },
   "sheets": [
     [
-      "f74f2218-c30e-45a2-93ff-09be1aef6a2e",
-      "USB-LiDAR-VL53L9"
+      "0f9f719d-09f7-46af-8a48-5c79f273809d",
+      "Root"
     ],
     [
-      "5a5bb877-d599-4977-95b0-8c1a8ee6fefa",
-      "Power"
+      "696fdcf3-741a-4bae-9ce5-b5a25630068d",
+      "[2] Microcontroller"
     ],
     [
-      "89073032-b5a9-4994-931e-998ef2659408",
-      "LiDAR Sensor"
+      "35842e5e-fb6c-454b-81c6-9e544f7c0c7c",
+      "[3] Power"
     ],
     [
-      "ab4da3c3-99ce-4525-831c-d6047ff492e2",
-      "IMU Sensor"
+      "e1b72003-e2ad-4fc0-a3ae-b80e7b0b00ab",
+      "[4] LiDAR Sensor"
     ],
     [
-      "3d29260a-8d7f-4119-a0e3-1d027e51dbb9",
-      "Microcontroller"
+      "ab048c90-8d24-4002-8735-6cbff1156c53",
+      "[5] IMU Sensor"
     ]
   ],
   "text_variables": {},

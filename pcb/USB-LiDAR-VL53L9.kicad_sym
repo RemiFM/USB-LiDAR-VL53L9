@@ -2,14 +2,14 @@
 	(version 20251024)
 	(generator "kicad_symbol_editor")
 	(generator_version "10.0")
-	(symbol "74LVC1T45DW-7"
+	(symbol "GT-USB-7010ASV"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "U"
-			(at -6.35 8.89 0)
+		(property "Reference" "J"
+			(at 10.16 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18,30 +18,18 @@
 				)
 			)
 		)
-		(property "Value" "74LVC1T45"
-			(at 3.81 8.89 0)
+		(property "Value" "GT-USB-7010ASV"
+			(at 10.16 1.524 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "USB-LiDAR-VL53L9:Diodes_Inc_SOT363"
-			(at 0 -11.43 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/74LVC1T45.pdf"
-			(at 0 -21.59 0)
+		(property "Footprint" "USB-LiDAR-VL53L9:GT-USB-7010ASV"
+			(at 10.668 -49.276 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -51,8 +39,8 @@
 				)
 			)
 		)
-		(property "Description" "IC XLTR VL BIDIR SOT-363"
-			(at 0 -21.59 0)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2988369.pdf"
+			(at 10.16 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -62,8 +50,8 @@
 				)
 			)
 		)
-		(property "Digi-Key" "31-74LVC1T45DW-7CT-ND"
-			(at 0 -21.59 0)
+		(property "Description" "CONN RCPT USB 2.0 Type-C 16POS SMD R/A"
+			(at 10.16 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -73,8 +61,8 @@
 				)
 			)
 		)
-		(property "SKU" "74LVC1T45DW-7"
-			(at 0 -21.59 0)
+		(property "Manufacturer" "G-Switch"
+			(at 10.16 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -84,8 +72,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Diodes Incorporated"
-			(at 0 -21.59 0)
+		(property "MPN" "GT-USB-7010ASV"
+			(at 10.16 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -95,8 +83,8 @@
 				)
 			)
 		)
-		(property "ki_fp_filters" "*SC?70*"
-			(at 0 0 0)
+		(property "LCSC Part #" "C2988369"
+			(at 10.16 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -106,10 +94,10 @@
 				)
 			)
 		)
-		(symbol "74LVC1T45DW-7_0_1"
+		(symbol "GT-USB-7010ASV_0_1"
 			(rectangle
-				(start -7.62 7.62)
-				(end 7.62 -7.62)
+				(start 0 0)
+				(end 20.32 -35.56)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -120,10 +108,140 @@
 			)
 			(polyline
 				(pts
-					(xy -2.54 0) (xy -2.54 1.016) (xy -0.762 1.016)
+					(xy 1.27 -21.59) (xy 1.27 -13.97)
 				)
 				(stroke
-					(width 0)
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 2.54 -21.59)
+				(end 3.81 -13.97)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(arc
+				(start 2.54 -13.97)
+				(mid 3.175 -13.3377)
+				(end 3.81 -13.97)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 2.54 -13.97)
+				(mid 3.175 -13.3377)
+				(end 3.81 -13.97)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(arc
+				(start 1.27 -13.97)
+				(mid 3.175 -12.0733)
+				(end 5.08 -13.97)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 5.08 -21.59)
+				(mid 3.175 -23.4867)
+				(end 1.27 -21.59)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 3.81 -21.59)
+				(mid 3.175 -22.2223)
+				(end 2.54 -21.59)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 3.81 -21.59)
+				(mid 3.175 -22.2223)
+				(end 2.54 -21.59)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.08 -13.97) (xy 5.08 -21.59)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 7.62 -16.637)
+				(radius 0.635)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 8.89 -13.462) (xy 10.16 -10.922) (xy 11.43 -13.462) (xy 8.89 -13.462)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 10.16 -19.812) (xy 12.7 -17.272) (xy 12.7 -16.002)
+				)
+				(stroke
+					(width 0.508)
 					(type default)
 				)
 				(fill
@@ -132,10 +250,10 @@
 			)
 			(polyline
 				(pts
-					(xy -0.762 0) (xy -0.762 2.032) (xy 1.016 1.016) (xy -0.762 0)
+					(xy 10.16 -21.082) (xy 7.62 -18.542) (xy 7.62 -17.272)
 				)
 				(stroke
-					(width 0)
+					(width 0.508)
 					(type default)
 				)
 				(fill
@@ -144,75 +262,43 @@
 			)
 			(polyline
 				(pts
-					(xy -0.762 -1.016) (xy -2.54 -1.016) (xy -2.54 0) (xy -4.572 0)
+					(xy 10.16 -23.622) (xy 10.16 -13.462)
 				)
 				(stroke
-					(width 0)
+					(width 0.508)
 					(type default)
 				)
 				(fill
 					(type none)
 				)
 			)
-			(polyline
-				(pts
-					(xy 1.016 1.016) (xy 2.794 1.016) (xy 2.794 0) (xy 4.064 0)
-				)
+			(circle
+				(center 10.16 -23.622)
+				(radius 1.27)
 				(stroke
 					(width 0)
 					(type default)
 				)
 				(fill
-					(type none)
+					(type outline)
 				)
 			)
-			(polyline
-				(pts
-					(xy 1.016 0) (xy 1.016 -1.778) (xy 1.016 -2.032) (xy -0.762 -1.016) (xy 1.016 0)
-				)
+			(rectangle
+				(start 12.065 -16.002)
+				(end 13.335 -14.732)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 2.794 0) (xy 2.794 -1.016) (xy 1.016 -1.016)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
+					(type outline)
 				)
 			)
 		)
-		(symbol "74LVC1T45DW-7_1_1"
-			(pin power_in line
-				(at -2.54 10.16 270)
-				(length 2.54)
-				(name "VCCA"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 0 -10.16 90)
-				(length 2.54)
+		(symbol "GT-USB-7010ASV_1_1"
+			(pin passive line
+				(at 10.16 -40.64 90)
+				(length 5.08)
 				(name "GND"
 					(effects
 						(font
@@ -220,7 +306,25 @@
 						)
 					)
 				)
-				(number "2"
+				(number "A1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 25.4 -2.54 180)
+				(length 5.08)
+				(name "VBUS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -229,16 +333,16 @@
 				)
 			)
 			(pin bidirectional line
-				(at -10.16 0 0)
-				(length 2.54)
-				(name "A"
+				(at 25.4 -7.62 180)
+				(length 5.08)
+				(name "CC1"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "3"
+				(number "A5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -247,34 +351,16 @@
 				)
 			)
 			(pin bidirectional line
-				(at 10.16 0 180)
-				(length 2.54)
-				(name "B"
+				(at 25.4 -20.32 180)
+				(length 5.08)
+				(name "D+"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -10.16 -5.08 0)
-				(length 2.54)
-				(name "DIR"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "5"
+				(number "A6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -282,17 +368,17 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at 2.54 10.16 270)
-				(length 2.54)
-				(name "VCCB"
+			(pin bidirectional line
+				(at 25.4 -15.24 180)
+				(length 5.08)
+				(name "D-"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "6"
+				(number "A7"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -300,389 +386,17 @@
 					)
 				)
 			)
-		)
-		(embedded_fonts no)
-	)
-	(symbol "D3V3X4U10LP"
-		(pin_names
-			(hide yes)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "D"
-			(at 6.35 2.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "D3V3X4U10LP"
-			(at 6.35 0.635 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "USB-LiDAR-VL53L9:Diodes_Inc_U-DFN2510-10"
-			(at 0 -13.716 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/D3V3X4U10LP.pdf"
-			(at -1.27 -13.716 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "TVS DIODE 3.3VWM 3V UDFN251010"
-			(at -1.27 -13.716 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digi-Key" "D3V3X4U10LP-7DICT-ND"
-			(at -1.27 -13.716 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SKU" "D3V3X4U10LP-7"
-			(at -1.27 -13.716 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Diodes Incorporated"
-			(at -1.27 -13.716 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_keywords" "usb esd protection suppression transient"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "SOT?23*"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "D3V3X4U10LP_0_1"
-			(rectangle
-				(start -5.715 2.54)
-				(end 5.715 -2.54)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(polyline
-				(pts
-					(xy -4.572 1.016) (xy -4.572 1.27) (xy -3.048 1.27)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -3.81 2.54) (xy -3.81 1.27)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -3.81 1.27) (xy -3.81 -1.27) (xy 1.27 -1.27) (xy 1.27 1.27)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -3.81 1.27) (xy -3.175 0) (xy -4.445 0) (xy -3.81 1.27)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -1.27 2.54) (xy -1.27 1.27)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center -1.27 -1.27)
-				(radius 0.254)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type outline)
-				)
-			)
-			(polyline
-				(pts
-					(xy -1.27 -1.27) (xy -1.27 1.27)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -0.635 0) (xy -1.905 0) (xy -1.27 1.27) (xy -0.635 0)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy -0.508 1.27) (xy -2.032 1.27) (xy -2.032 1.016)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0 -1.27) (xy 0 -2.54)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 0 -1.27)
-				(radius 0.254)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type outline)
-				)
-			)
-			(polyline
-				(pts
-					(xy 0.508 1.016) (xy 0.508 1.27) (xy 1.905 1.27) (xy 2.032 1.27)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.27 2.54) (xy 1.27 1.27)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.27 1.27) (xy 0.635 0) (xy 1.905 0) (xy 1.27 1.27)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 1.27 -1.27)
-				(radius 0.254)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type outline)
-				)
-			)
-			(circle
-				(center 1.27 -1.27)
-				(radius 0.254)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type outline)
-				)
-			)
-			(polyline
-				(pts
-					(xy 3.048 1.016) (xy 3.048 1.27) (xy 4.445 1.27) (xy 4.572 1.27)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 3.81 2.54) (xy 3.81 1.27)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 3.81 1.27) (xy 3.81 -1.27) (xy 1.27 -1.27)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 3.81 1.27) (xy 3.175 0) (xy 4.445 0) (xy 3.81 1.27)
-				)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-		)
-		(symbol "D3V3X4U10LP_1_0"
-			(pin passive line
-				(at 0 -5.08 90)
-				(length 2.54)
-				(name "A"
+			(pin bidirectional line
+				(at 25.4 -30.48 180)
+				(length 5.08)
+				(name "SBU1"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "3"
+				(number "A8"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -691,37 +405,17 @@
 				)
 			)
 			(pin passive line
-				(at 0 -5.08 90)
-				(length 2.54)
+				(at 25.4 -2.54 180)
+				(length 5.08)
 				(hide yes)
-				(name "A"
+				(name "VBUS"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "8"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(symbol "D3V3X4U10LP_1_1"
-			(pin passive line
-				(at -3.81 5.08 270)
-				(length 2.54)
-				(name "K"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
+				(number "A9"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -730,16 +424,89 @@
 				)
 			)
 			(pin passive line
-				(at -1.27 5.08 270)
-				(length 2.54)
-				(name "K"
+				(at 10.16 -40.64 90)
+				(length 5.08)
+				(hide yes)
+				(name "GND"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "2"
+				(number "A12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 25.4 -10.16 180)
+				(length 5.08)
+				(name "CC2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 25.4 -22.86 180)
+				(length 5.08)
+				(name "D+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 25.4 -17.78 180)
+				(length 5.08)
+				(name "D-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 25.4 -33.02 180)
+				(length 5.08)
+				(name "SBU2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B8"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -748,110 +515,16 @@
 				)
 			)
 			(pin passive line
-				(at 1.27 5.08 270)
-				(length 2.54)
-				(name "K"
+				(at 2.54 -40.64 90)
+				(length 5.08)
+				(name "SHIELD"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 3.81 5.08 270)
-				(length 2.54)
-				(name "K"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "5"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin no_connect line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(hide yes)
-				(name "K"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "6"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin no_connect line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(hide yes)
-				(name "K"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "7"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin no_connect line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(hide yes)
-				(name "K"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "9"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin no_connect line
-				(at 2.54 -5.08 90)
-				(length 2.54)
-				(hide yes)
-				(name "K"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "10"
+				(number "SH"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1473,6 +1146,839 @@
 		)
 		(embedded_fonts no)
 	)
+	(symbol "RCLAMP0522P-ES"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at 0 8.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "RCLAMP0522P-ES"
+			(at 0 6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "USB-LiDAR-VL53L9:DFN1610-6L"
+			(at 0 -13.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C19170902.pdf"
+			(at 0 -13.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "ESD DIODE 5VWM 15VC DFN1610-6L"
+			(at 0 -13.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RCLAMP0522P-ES"
+			(at 0 -13.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "ElecSuper"
+			(at 0 -13.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C19170902"
+			(at 0 -13.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "RCLAMP0522P-ES_0_0"
+			(circle
+				(center -1.524 1.27)
+				(radius 0.0001)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center -0.508 3.302)
+				(radius 0.0001)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center -0.508 -3.302)
+				(radius 0.0001)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0.508 3.302)
+				(radius 0.0001)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 0.508 -3.302)
+				(radius 0.0001)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 1.524 -1.27)
+				(radius 0.0001)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "RCLAMP0522P-ES_0_1"
+			(polyline
+				(pts
+					(xy -2.54 1.27) (xy 1.5132 1.2699)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.54 -1.27) (xy 1.5232 -1.2719)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 1.778) (xy -1.016 1.778) (xy -1.524 2.794) (xy -2.032 1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -1.778) (xy -1.016 -1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.016 2.794) (xy -2.032 2.794)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.016 -2.794) (xy -2.032 -2.794) (xy -1.524 -1.778) (xy -1.016 -2.794)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -0.5122 3.2979) (xy -0.508 3.302) (xy 0.508 3.302) (xy 0 2.794) (xy 0 -2.794) (xy -0.508 -3.302)
+					(xy 0.508 -3.302) (xy 0 -3.81)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -0.508 0.127) (xy -0.508 0.508) (xy 0.508 0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.508 -0.508) (xy -0.508 -0.508) (xy 0 0.508) (xy 0.508 -0.508)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.016 2.794) (xy 2.032 2.794)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.016 -1.778) (xy 2.032 -1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.032 1.778) (xy 1.016 1.778) (xy 1.524 2.794) (xy 2.032 1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.032 -2.794) (xy 1.016 -2.794) (xy 1.524 -1.778) (xy 2.032 -2.794)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "RCLAMP0522P-ES_1_1"
+			(rectangle
+				(start -2.54 4.064)
+				(end 2.54 -4.064)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(polyline
+				(pts
+					(xy -0.508 3.302) (xy -1.524 3.302) (xy -1.524 -3.302) (xy -0.508 -3.302)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.508 -3.302) (xy 1.524 -3.302) (xy 1.524 3.302) (xy 0.508 3.302)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 1.27 0)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -1.27 0)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -6.35 90)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -6.35 90)
+				(length 2.54)
+				(hide yes)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 -1.27 180)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 1.27 180)
+				(length 2.54)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "RT9013"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at 0 6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 0 -19.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "RT9013_0_1"
+			(rectangle
+				(start -5.08 4.445)
+				(end 5.08 -5.08)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "RT9013_1_1"
+			(pin power_in line
+				(at -7.62 2.54 0)
+				(length 2.54)
+				(name "IN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -7.62 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -7.62 0 0)
+				(length 2.54)
+				(name "EN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin no_connect line
+				(at 7.62 0 180)
+				(length 2.54)
+				(hide yes)
+				(name "NC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at 7.62 2.54 180)
+				(length 2.54)
+				(name "OUT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "SGM6013-3.3"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SGM6013-3.3"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:TSOT-23-5"
+			(at 0 -22.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C2908141.pdf"
+			(at 0 -22.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1.6MHz 800mA Synchronous Step-Down Converter Fixed 3.3V"
+			(at 0 -22.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SGM6013-3.3YTN5G/TR"
+			(at 0 -22.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "SGMICRO"
+			(at -1.27 -22.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C2908141"
+			(at 0 -22.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "SGM6013-3.3_0_1"
+			(rectangle
+				(start -5.08 0)
+				(end 5.08 -8.89)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "SGM6013-3.3_1_1"
+			(pin power_in line
+				(at -7.62 -1.27 0)
+				(length 2.54)
+				(name "VIN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -11.43 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -7.62 -3.81 0)
+				(length 2.54)
+				(name "EN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 7.62 -6.35 180)
+				(length 2.54)
+				(name "FB"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 7.62 -1.27 180)
+				(length 2.54)
+				(name "SW"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 	(symbol "SN74AXC1T45DCKR"
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1489,7 +1995,7 @@
 				)
 			)
 		)
-		(property "Value" "SN74AXC1T45DCKR"
+		(property "Value" "SN74LVC1T45DCKR"
 			(at 3.81 8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1501,17 +2007,6 @@
 			)
 		)
 		(property "Footprint" "USB-LiDAR-VL53L9:TI_SOT363-DCK0006A"
-			(at 0 -11.43 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/gpn/sn74axc1t45"
 			(at 0 -21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1522,7 +2017,7 @@
 				)
 			)
 		)
-		(property "Description" "IC XLTR VL BIDIR SC-70-6"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1t45.pdf"
 			(at 0 -21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1533,7 +2028,7 @@
 				)
 			)
 		)
-		(property "Digi-Key" "296-48341-1-ND"
+		(property "Description" "SINGLE-BIT DUAL-SUPPLY BUS TRANSCEIVER WITH CONFIGURABLE VOLTAGE TRANSLATION AND 3-STATE OUTPUTS"
 			(at 0 -21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1544,7 +2039,7 @@
 				)
 			)
 		)
-		(property "SKU" "SN74AXC1T45DCKR"
+		(property "Manufacturer" "TI"
 			(at 0 -21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1555,7 +2050,18 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Texas Instruments"
+		(property "MPN" "SN74LVC1T45DCKR"
+			(at 0 -21.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C9382"
 			(at 0 -21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1764,261 +2270,6 @@
 					)
 				)
 				(number "6"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-		)
-		(embedded_fonts no)
-	)
-	(symbol "SN74LVC1G17"
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "U"
-			(at 0 3.81 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SN74LVC1G17"
-			(at 0 -3.81 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "USB-LiDAR-VL53L9:TI_SOT_DCK0005A"
-			(at 0 -6.35 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf"
-			(at 0 -6.35 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "IC BUFF 1.65V SC-70-5"
-			(at 0 -6.35 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Digi-Key" "296-11934-1-ND"
-			(at 0 -6.35 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "SKU" "SN74LVC1G17DCKR"
-			(at 0 -6.35 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
-			(at 0 -6.35 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "ki_keywords" "Single Gate Buff Schmitt LVC CMOS"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_fp_filters" "SOT?23* SOT?553* Texas?R-PDSO-G5?DCK* Texas?R-PDSO-N5?DRL* Texas?X2SON*0.8x0.8mm*P0.48mm*"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "SN74LVC1G17_0_1"
-			(polyline
-				(pts
-					(xy -7.62 6.35) (xy -7.62 -6.35) (xy 5.08 0) (xy -7.62 6.35)
-				)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(polyline
-				(pts
-					(xy -3.81 -1.27) (xy -2.54 -1.27) (xy -2.54 1.27) (xy -1.27 1.27)
-				)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(polyline
-				(pts
-					(xy -2.54 -1.27) (xy -1.27 -1.27) (xy -1.27 1.27) (xy 0 1.27)
-				)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-		)
-		(symbol "SN74LVC1G17_1_1"
-			(pin no_connect line
-				(at -7.62 5.08 180)
-				(length 5.08)
-				(hide yes)
-				(name "NC"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -12.7 0 0)
-				(length 5.08)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at -5.08 -10.16 90)
-				(length 5.08)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at 10.16 0 180)
-				(length 5.08)
-				(name ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at -5.08 10.16 270)
-				(length 5.08)
-				(name "VCC"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2734,14 +2985,14 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "TCAN341X"
+	(symbol "TPD4E05U06"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at 0 11.176 0)
+			(at 0 -19.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2750,8 +3001,8 @@
 				)
 			)
 		)
-		(property "Value" "TCAN341X"
-			(at 0 8.89 0)
+		(property "Value" "TPD4E05U06"
+			(at 0 -21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2760,19 +3011,8 @@
 				)
 			)
 		)
-		(property "Footprint" "USB-LiDAR-VL53L9:TI_SOT23_DDF0008A"
-			(at 0 -9.398 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tcan3413.pdf?ts=1712103284455"
-			(at 0 -9.398 0)
+		(property "Footprint" ""
+			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2782,8 +3022,8 @@
 				)
 			)
 		)
-		(property "Description" "IC TRANSCEIVER HALF 1/1 TSOT23-8"
-			(at 0 -9.398 0)
+		(property "Datasheet" ""
+			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2793,8 +3033,8 @@
 				)
 			)
 		)
-		(property "Digi-Key" "296-TCAN3413DDFRCT-ND"
-			(at 0 -9.398 0)
+		(property "Description" ""
+			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -2804,47 +3044,606 @@
 				)
 			)
 		)
-		(property "SKU" "TCAN3413DDFR"
-			(at 0 -9.398 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
-			(at 0 -9.398 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "TCAN341X_1_1"
+		(symbol "TPD4E05U06_0_0"
 			(rectangle
-				(start -7.62 7.62)
-				(end 7.62 -7.62)
+				(start -15.24 -3.175)
+				(end 15.875 -14.605)
 				(stroke
 					(width 0)
-					(type solid)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -15.24 -5.715) (xy 15.875 -5.715)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -15.24 -7.62) (xy -17.78 -7.62)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -15.24 -11.43) (xy -17.78 -11.43)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -10.16 -1.27) (xy -7.62 -1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -10.16 -3.175) (xy -10.16 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -7.62 0) (xy -7.62 -1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -3.81 -1.27) (xy -1.27 -1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -3.81 -5.715) (xy -3.81 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 0) (xy -1.27 -1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 -1.27) (xy 5.08 -1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 -12.065) (xy 2.54 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 5.08 0) (xy 5.08 -1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 8.89 -1.27) (xy 11.43 -1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 8.89 -14.605) (xy 8.89 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 11.43 0) (xy 11.43 -1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 15.875 -8.89) (xy -15.24 -8.89)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 15.875 -12.065) (xy -15.24 -12.065)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "TPD4E05U06_0_1"
+			(rectangle
+				(start -17.78 0)
+				(end 17.78 -16.51)
+				(stroke
+					(width 0.254)
+					(type default)
 				)
 				(fill
 					(type background)
 				)
 			)
-			(pin input line
-				(at -10.16 -2.54 0)
+			(circle
+				(center -15.2459 -5.7053)
+				(radius 0.2794)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(circle
+				(center -15.2459 -8.8803)
+				(radius 0.2794)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(circle
+				(center -15.2459 -12.0553)
+				(radius 0.2794)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy -14.224 -8.89) (xy -15.24 -8.89)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -12.7 -3.81) (xy -12.7 -2.54) (xy -11.43 -3.175) (xy -12.7 -3.81)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -12.7 -6.35) (xy -12.7 -5.08) (xy -11.43 -5.715) (xy -12.7 -6.35)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -12.7 -12.7) (xy -12.7 -11.43) (xy -11.43 -12.065) (xy -12.7 -12.7)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -12.7 -15.24) (xy -12.7 -13.97) (xy -11.43 -14.605) (xy -12.7 -15.24)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -11.43 -3.81) (xy -11.43 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -11.43 -6.35) (xy -11.43 -5.08)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -11.43 -12.7) (xy -11.43 -11.43)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -11.43 -15.24) (xy -11.43 -13.97)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center -10.16 -3.175)
+				(radius 0.2794)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(circle
+				(center -3.81 -5.715)
+				(radius 0.2794)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy -0.381 -9.525) (xy -0.381 -8.255) (xy 0.889 -8.89) (xy -0.381 -9.525)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.889 -8.255) (xy 0.635 -7.874)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.889 -9.525) (xy 0.889 -8.255)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.889 -9.525) (xy 1.143 -9.906)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 2.54 -12.065)
+				(radius 0.2794)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(circle
+				(center 8.89 -14.605)
+				(radius 0.2794)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 12.7 -3.81) (xy 12.7 -2.54) (xy 13.97 -3.175) (xy 12.7 -3.81)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 12.7 -6.35) (xy 12.7 -5.08) (xy 13.97 -5.715) (xy 12.7 -6.35)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 12.7 -12.7) (xy 12.7 -11.43) (xy 13.97 -12.065) (xy 12.7 -12.7)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 12.7 -15.24) (xy 12.7 -13.97) (xy 13.97 -14.605) (xy 12.7 -15.24)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 13.97 -3.81) (xy 13.97 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 13.97 -6.35) (xy 13.97 -5.08)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 13.97 -12.7) (xy 13.97 -11.43)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 13.97 -15.24) (xy 13.97 -13.97)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 15.8831 -5.7261)
+				(radius 0.2794)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(circle
+				(center 15.8831 -8.9011)
+				(radius 0.2794)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(circle
+				(center 15.8831 -12.0761)
+				(radius 0.2794)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+		)
+		(symbol "TPD4E05U06_1_1"
+			(pin passive line
+				(at -10.16 2.54 270)
 				(length 2.54)
-				(name "TXD"
+				(name "D1+"
 					(effects
 						(font
-							(size 1.27 1.27)
+							(size 0 0)
 						)
 					)
 				)
@@ -2856,13 +3655,13 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at 10.16 -5.08 180)
+			(pin passive line
+				(at -3.81 2.54 270)
 				(length 2.54)
-				(name "GND"
+				(name "D1-"
 					(effects
 						(font
-							(size 1.27 1.27)
+							(size 0 0)
 						)
 					)
 				)
@@ -2875,12 +3674,12 @@
 				)
 			)
 			(pin power_in line
-				(at -10.16 5.08 0)
+				(at -20.32 -7.62 0)
 				(length 2.54)
-				(name "VCC"
+				(name "GND"
 					(effects
 						(font
-							(size 1.27 1.27)
+							(size 0 0)
 						)
 					)
 				)
@@ -2892,13 +3691,13 @@
 					)
 				)
 			)
-			(pin output line
-				(at -10.16 -5.08 0)
+			(pin passive line
+				(at 2.54 2.54 270)
 				(length 2.54)
-				(name "RXD"
+				(name "D2+"
 					(effects
 						(font
-							(size 1.27 1.27)
+							(size 0 0)
 						)
 					)
 				)
@@ -2910,13 +3709,13 @@
 					)
 				)
 			)
-			(pin power_in line
-				(at -10.16 2.54 0)
+			(pin passive line
+				(at 8.89 2.54 270)
 				(length 2.54)
-				(name "VIO"
+				(name "D2-"
 					(effects
 						(font
-							(size 1.27 1.27)
+							(size 0 0)
 						)
 					)
 				)
@@ -2927,15 +3726,14 @@
 						)
 					)
 				)
-				(alternate "SHDN" input line)
 			)
-			(pin bidirectional line
-				(at 10.16 5.08 180)
+			(pin free line
+				(at 11.43 2.54 270)
 				(length 2.54)
-				(name "CANL"
+				(name "NC"
 					(effects
 						(font
-							(size 1.27 1.27)
+							(size 0 0)
 						)
 					)
 				)
@@ -2947,13 +3745,13 @@
 					)
 				)
 			)
-			(pin bidirectional line
-				(at 10.16 2.54 180)
+			(pin free line
+				(at 5.08 2.54 270)
 				(length 2.54)
-				(name "CANH"
+				(name "NC"
 					(effects
 						(font
-							(size 1.27 1.27)
+							(size 0 0)
 						)
 					)
 				)
@@ -2965,13 +3763,13 @@
 					)
 				)
 			)
-			(pin input line
-				(at 10.16 -1.27 180)
+			(pin power_in line
+				(at -20.32 -11.43 0)
 				(length 2.54)
-				(name "STBY"
+				(name "GND"
 					(effects
 						(font
-							(size 1.27 1.27)
+							(size 0 0)
 						)
 					)
 				)
@@ -2983,426 +3781,17 @@
 					)
 				)
 			)
-		)
-		(embedded_fonts no)
-	)
-	(symbol "USB4510"
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "J"
-			(at 10.16 3.81 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "USB4510-03-1-A"
-			(at 10.16 1.524 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "USB-LiDAR-VL53L9:GCT_USB4510"
-			(at 10.668 -49.276 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://gct.co/files/specs/usb4510-spec.pdf"
-			(at 10.668 -49.276 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "USB C REC 16P 3U\" MID MNT 1.6MM"
-			(at 10.668 -49.276 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digi-Key" "2073-USB4510-03-1-ACT-ND"
-			(at 10.668 -49.276 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "SKU" "USB4510-03-1-A"
-			(at 10.668 -49.276 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "GCT"
-			(at 10.668 -49.276 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(symbol "USB4510_0_0"
-			(rectangle
-				(start 9.906 -35.56)
-				(end 10.414 -34.544)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start 20.32 -2.286)
-				(end 19.304 -2.794)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start 20.32 -7.366)
-				(end 19.304 -7.874)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start 20.32 -9.906)
-				(end 19.304 -10.414)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start 20.32 -14.986)
-				(end 19.304 -15.494)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start 20.32 -17.526)
-				(end 19.304 -18.034)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start 20.32 -20.066)
-				(end 19.304 -20.574)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start 20.32 -22.606)
-				(end 19.304 -23.114)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start 20.32 -30.226)
-				(end 19.304 -30.734)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start 20.32 -32.766)
-				(end 19.304 -33.274)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-		)
-		(symbol "USB4510_0_1"
-			(rectangle
-				(start 0 0)
-				(end 20.32 -35.56)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-			(polyline
-				(pts
-					(xy 1.27 -21.59) (xy 1.27 -13.97)
-				)
-				(stroke
-					(width 0.508)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(rectangle
-				(start 2.54 -21.59)
-				(end 3.81 -13.97)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type outline)
-				)
-			)
-			(arc
-				(start 2.54 -13.97)
-				(mid 3.175 -13.3377)
-				(end 3.81 -13.97)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start 2.54 -13.97)
-				(mid 3.175 -13.3377)
-				(end 3.81 -13.97)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type outline)
-				)
-			)
-			(arc
-				(start 1.27 -13.97)
-				(mid 3.175 -12.0733)
-				(end 5.08 -13.97)
-				(stroke
-					(width 0.508)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start 5.08 -21.59)
-				(mid 3.175 -23.4867)
-				(end 1.27 -21.59)
-				(stroke
-					(width 0.508)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start 3.81 -21.59)
-				(mid 3.175 -22.2223)
-				(end 2.54 -21.59)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(arc
-				(start 3.81 -21.59)
-				(mid 3.175 -22.2223)
-				(end 2.54 -21.59)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type outline)
-				)
-			)
-			(polyline
-				(pts
-					(xy 5.08 -13.97) (xy 5.08 -21.59)
-				)
-				(stroke
-					(width 0.508)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 7.62 -16.637)
-				(radius 0.635)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type outline)
-				)
-			)
-			(polyline
-				(pts
-					(xy 8.89 -13.462) (xy 10.16 -10.922) (xy 11.43 -13.462) (xy 8.89 -13.462)
-				)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type outline)
-				)
-			)
-			(polyline
-				(pts
-					(xy 10.16 -19.812) (xy 12.7 -17.272) (xy 12.7 -16.002)
-				)
-				(stroke
-					(width 0.508)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 10.16 -21.082) (xy 7.62 -18.542) (xy 7.62 -17.272)
-				)
-				(stroke
-					(width 0.508)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 10.16 -23.622) (xy 10.16 -13.462)
-				)
-				(stroke
-					(width 0.508)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(circle
-				(center 10.16 -23.622)
-				(radius 1.27)
-				(stroke
-					(width 0)
-					(type default)
-				)
-				(fill
-					(type outline)
-				)
-			)
-			(rectangle
-				(start 12.065 -16.002)
-				(end 13.335 -14.732)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type outline)
-				)
-			)
-		)
-		(symbol "USB4510_1_1"
-			(pin passive line
-				(at 10.16 -40.64 90)
-				(length 5.08)
-				(name "GND"
+			(pin free line
+				(at -1.27 2.54 270)
+				(length 2.54)
+				(name "NC"
 					(effects
 						(font
-							(size 1.27 1.27)
+							(size 0 0)
 						)
 					)
 				)
-				(number "A1"
+				(number "9"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3410,217 +3799,17 @@
 					)
 				)
 			)
-			(pin passive line
-				(at 25.4 -2.54 180)
-				(length 5.08)
-				(name "VBUS"
+			(pin free line
+				(at -7.62 2.54 270)
+				(length 2.54)
+				(name "NC"
 					(effects
 						(font
-							(size 1.27 1.27)
+							(size 0 0)
 						)
 					)
 				)
-				(number "A4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 25.4 -7.62 180)
-				(length 5.08)
-				(name "CC1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "A5"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 25.4 -20.32 180)
-				(length 5.08)
-				(name "D+"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "A6"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 25.4 -15.24 180)
-				(length 5.08)
-				(name "D-"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "A7"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 25.4 -30.48 180)
-				(length 5.08)
-				(name "SBU1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "A8"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 25.4 -2.54 180)
-				(length 5.08)
-				(hide yes)
-				(name "VBUS"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "A9"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 10.16 -40.64 90)
-				(length 5.08)
-				(hide yes)
-				(name "GND"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "A12"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 25.4 -10.16 180)
-				(length 5.08)
-				(name "CC2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B5"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 25.4 -22.86 180)
-				(length 5.08)
-				(name "D+"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B6"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 25.4 -17.78 180)
-				(length 5.08)
-				(name "D-"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B7"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 25.4 -33.02 180)
-				(length 5.08)
-				(name "SBU2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "B8"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 2.54 -40.64 90)
-				(length 5.08)
-				(name "SHIELD"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "SH"
+				(number "10"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3658,7 +3847,7 @@
 			)
 		)
 		(property "Footprint" "USB-LiDAR-VL53L9:ST_VL53L9CX"
-			(at 0 -34.798 0)
+			(at 0 -36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3669,7 +3858,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.st.com/resource/en/datasheet/vl53l9cx.pdf"
-			(at 0 -34.798 0)
+			(at 0 -36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -3703,8 +3892,8 @@
 				)
 			)
 			(pin power_in line
-				(at -27.94 -22.86 90)
-				(length 2.54)
+				(at -27.94 -25.4 90)
+				(length 5.08)
 				(name "VSS"
 					(effects
 						(font
@@ -3721,8 +3910,8 @@
 				)
 			)
 			(pin power_in line
-				(at 33.02 -12.7 180)
-				(length 2.54)
+				(at 35.56 -12.7 180)
+				(length 5.08)
 				(name "VSS_DRIVER"
 					(effects
 						(font
@@ -3739,8 +3928,8 @@
 				)
 			)
 			(pin power_in line
-				(at 33.02 -10.16 180)
-				(length 2.54)
+				(at 35.56 -10.16 180)
+				(length 5.08)
 				(name "VSS_DRIVER"
 					(effects
 						(font
@@ -3757,8 +3946,8 @@
 				)
 			)
 			(pin power_in line
-				(at -25.4 -22.86 90)
-				(length 2.54)
+				(at -25.4 -25.4 90)
+				(length 5.08)
 				(name "VSS"
 					(effects
 						(font
@@ -3775,8 +3964,8 @@
 				)
 			)
 			(pin output line
-				(at -33.02 17.78 0)
-				(length 2.54)
+				(at -35.56 17.78 0)
+				(length 5.08)
 				(name "DATA_P"
 					(effects
 						(font
@@ -3793,8 +3982,8 @@
 				)
 			)
 			(pin output line
-				(at -33.02 15.24 0)
-				(length 2.54)
+				(at -35.56 15.24 0)
+				(length 5.08)
 				(name "DATA_N"
 					(effects
 						(font
@@ -3811,8 +4000,8 @@
 				)
 			)
 			(pin power_in line
-				(at -22.86 -22.86 90)
-				(length 2.54)
+				(at -22.86 -25.4 90)
+				(length 5.08)
 				(name "VSS"
 					(effects
 						(font
@@ -3829,8 +4018,8 @@
 				)
 			)
 			(pin output line
-				(at -33.02 11.43 0)
-				(length 2.54)
+				(at -35.56 11.43 0)
+				(length 5.08)
 				(name "CLK_P"
 					(effects
 						(font
@@ -3847,8 +4036,8 @@
 				)
 			)
 			(pin output line
-				(at -33.02 8.89 0)
-				(length 2.54)
+				(at -35.56 8.89 0)
+				(length 5.08)
 				(name "CLK_N"
 					(effects
 						(font
@@ -3865,8 +4054,8 @@
 				)
 			)
 			(pin bidirectional line
-				(at -33.02 -12.7 0)
-				(length 2.54)
+				(at -35.56 -12.7 0)
+				(length 5.08)
 				(name "INTR"
 					(effects
 						(font
@@ -3883,8 +4072,8 @@
 				)
 			)
 			(pin input line
-				(at -33.02 2.54 0)
-				(length 2.54)
+				(at -35.56 2.54 0)
+				(length 5.08)
 				(name "SCL"
 					(effects
 						(font
@@ -3901,8 +4090,8 @@
 				)
 			)
 			(pin bidirectional line
-				(at -33.02 5.08 0)
-				(length 2.54)
+				(at -35.56 5.08 0)
+				(length 5.08)
 				(name "SDA"
 					(effects
 						(font
@@ -3919,8 +4108,8 @@
 				)
 			)
 			(pin power_in line
-				(at 33.02 17.78 180)
-				(length 2.54)
+				(at 35.56 17.78 180)
+				(length 5.08)
 				(name "VBAT_LDD"
 					(effects
 						(font
@@ -3937,8 +4126,8 @@
 				)
 			)
 			(pin power_in line
-				(at 0 -22.86 90)
-				(length 2.54)
+				(at 0 -25.4 90)
+				(length 5.08)
 				(name "VSS"
 					(effects
 						(font
@@ -3955,8 +4144,8 @@
 				)
 			)
 			(pin power_in line
-				(at 2.54 -22.86 90)
-				(length 2.54)
+				(at 2.54 -25.4 90)
+				(length 5.08)
 				(name "VSS"
 					(effects
 						(font
@@ -3973,8 +4162,8 @@
 				)
 			)
 			(pin power_in line
-				(at 5.08 -22.86 90)
-				(length 2.54)
+				(at 5.08 -25.4 90)
+				(length 5.08)
 				(name "VSS"
 					(effects
 						(font
@@ -3991,8 +4180,8 @@
 				)
 			)
 			(pin power_in line
-				(at 7.62 -22.86 90)
-				(length 2.54)
+				(at 7.62 -25.4 90)
+				(length 5.08)
 				(name "VSS"
 					(effects
 						(font
@@ -4009,8 +4198,8 @@
 				)
 			)
 			(pin power_in line
-				(at 10.16 -22.86 90)
-				(length 2.54)
+				(at 10.16 -25.4 90)
+				(length 5.08)
 				(name "VSS"
 					(effects
 						(font
@@ -4027,8 +4216,8 @@
 				)
 			)
 			(pin power_in line
-				(at 12.7 -22.86 90)
-				(length 2.54)
+				(at 12.7 -25.4 90)
+				(length 5.08)
 				(name "VSS"
 					(effects
 						(font
@@ -4045,8 +4234,8 @@
 				)
 			)
 			(pin input line
-				(at -33.02 -8.89 0)
-				(length 2.54)
+				(at -35.56 -8.89 0)
+				(length 5.08)
 				(name "XSHUT"
 					(effects
 						(font
@@ -4063,8 +4252,8 @@
 				)
 			)
 			(pin power_in line
-				(at -20.32 -22.86 90)
-				(length 2.54)
+				(at -20.32 -25.4 90)
+				(length 5.08)
 				(name "VSS"
 					(effects
 						(font
@@ -4081,8 +4270,8 @@
 				)
 			)
 			(pin power_in line
-				(at 33.02 2.54 180)
-				(length 2.54)
+				(at 35.56 2.54 180)
+				(length 5.08)
 				(name "DVDD"
 					(effects
 						(font
@@ -4099,8 +4288,8 @@
 				)
 			)
 			(pin power_in line
-				(at 33.02 13.97 180)
-				(length 2.54)
+				(at 35.56 13.97 180)
+				(length 5.08)
 				(name "VBAT_RX"
 					(effects
 						(font
@@ -4117,8 +4306,8 @@
 				)
 			)
 			(pin power_in line
-				(at 15.24 -22.86 90)
-				(length 2.54)
+				(at 15.24 -25.4 90)
+				(length 5.08)
 				(name "VSS"
 					(effects
 						(font
@@ -4135,8 +4324,8 @@
 				)
 			)
 			(pin power_in line
-				(at 17.78 -22.86 90)
-				(length 2.54)
+				(at 17.78 -25.4 90)
+				(length 5.08)
 				(name "VSS"
 					(effects
 						(font
@@ -4153,8 +4342,8 @@
 				)
 			)
 			(pin power_in line
-				(at 20.32 -22.86 90)
-				(length 2.54)
+				(at 20.32 -25.4 90)
+				(length 5.08)
 				(name "VSS"
 					(effects
 						(font
@@ -4171,8 +4360,8 @@
 				)
 			)
 			(pin power_in line
-				(at 22.86 -22.86 90)
-				(length 2.54)
+				(at 22.86 -25.4 90)
+				(length 5.08)
 				(name "VSS"
 					(effects
 						(font
@@ -4189,8 +4378,8 @@
 				)
 			)
 			(pin power_in line
-				(at 25.4 -22.86 90)
-				(length 2.54)
+				(at 25.4 -25.4 90)
+				(length 5.08)
 				(name "VSS"
 					(effects
 						(font
@@ -4207,8 +4396,8 @@
 				)
 			)
 			(pin power_in line
-				(at 27.94 -22.86 90)
-				(length 2.54)
+				(at 27.94 -25.4 90)
+				(length 5.08)
 				(name "VSS"
 					(effects
 						(font
@@ -4225,8 +4414,8 @@
 				)
 			)
 			(pin bidirectional line
-				(at -33.02 -3.81 0)
-				(length 2.54)
+				(at -35.56 -3.81 0)
+				(length 5.08)
 				(name "SYNC_IN"
 					(effects
 						(font
@@ -4243,8 +4432,8 @@
 				)
 			)
 			(pin power_in line
-				(at -17.78 -22.86 90)
-				(length 2.54)
+				(at -17.78 -25.4 90)
+				(length 5.08)
 				(name "VSS"
 					(effects
 						(font
@@ -4261,8 +4450,8 @@
 				)
 			)
 			(pin power_in line
-				(at -15.24 -22.86 90)
-				(length 2.54)
+				(at -15.24 -25.4 90)
+				(length 5.08)
 				(name "VSS"
 					(effects
 						(font
@@ -4279,8 +4468,8 @@
 				)
 			)
 			(pin no_connect line
-				(at 31.75 -6.35 180)
-				(length 2.54)
+				(at 35.56 -6.35 180)
+				(length 5.08)
 				(hide yes)
 				(name "RSVD1"
 					(effects
@@ -4298,8 +4487,8 @@
 				)
 			)
 			(pin power_in line
-				(at -12.7 -22.86 90)
-				(length 2.54)
+				(at -12.7 -25.4 90)
+				(length 5.08)
 				(name "VSS"
 					(effects
 						(font
@@ -4316,8 +4505,8 @@
 				)
 			)
 			(pin power_in line
-				(at -10.16 -22.86 90)
-				(length 2.54)
+				(at -10.16 -25.4 90)
+				(length 5.08)
 				(name "VSS"
 					(effects
 						(font
@@ -4334,8 +4523,8 @@
 				)
 			)
 			(pin power_in line
-				(at 33.02 10.16 180)
-				(length 2.54)
+				(at 35.56 10.16 180)
+				(length 5.08)
 				(name "AVDD"
 					(effects
 						(font
@@ -4352,8 +4541,8 @@
 				)
 			)
 			(pin power_in line
-				(at 33.02 6.35 180)
-				(length 2.54)
+				(at 35.56 6.35 180)
+				(length 5.08)
 				(name "AVDD"
 					(effects
 						(font
@@ -4370,8 +4559,8 @@
 				)
 			)
 			(pin power_in line
-				(at 33.02 -1.27 180)
-				(length 2.54)
+				(at 35.56 -1.27 180)
+				(length 5.08)
 				(name "IOVDD"
 					(effects
 						(font
@@ -4388,8 +4577,8 @@
 				)
 			)
 			(pin power_in line
-				(at -7.62 -22.86 90)
-				(length 2.54)
+				(at -7.62 -25.4 90)
+				(length 5.08)
 				(name "VSS"
 					(effects
 						(font
@@ -4406,8 +4595,8 @@
 				)
 			)
 			(pin power_in line
-				(at -5.08 -22.86 90)
-				(length 2.54)
+				(at -5.08 -25.4 90)
+				(length 5.08)
 				(name "VSS"
 					(effects
 						(font
@@ -4424,8 +4613,8 @@
 				)
 			)
 			(pin passive line
-				(at -33.02 -6.35 0)
-				(length 2.54)
+				(at -35.56 -6.35 0)
+				(length 5.08)
 				(name "AP_CLK"
 					(effects
 						(font
@@ -4442,8 +4631,8 @@
 				)
 			)
 			(pin no_connect line
-				(at 31.75 -6.35 180)
-				(length 2.54)
+				(at 35.56 -6.35 180)
+				(length 5.08)
 				(hide yes)
 				(name "RSVD2"
 					(effects

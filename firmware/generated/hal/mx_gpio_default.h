@@ -33,19 +33,12 @@ extern "C" {
 /* Exported defines for gpio_default in HAL layer                             */
 /******************************************************************************/
 
-/* Primary aliases for GPIO PA2 pin */
-#define GPIO_OUT_PORT                                   HAL_GPIOA
-#define GPIO_OUT_PIN                                    HAL_GPIO_PIN_2
-#define GPIO_OUT_INIT_STATE                             HAL_GPIO_PIN_RESET
-#define GPIO_OUT_ACTIVE_STATE                           HAL_GPIO_PIN_SET
-#define GPIO_OUT_INACTIVE_STATE                         HAL_GPIO_PIN_RESET
-
 /* Primary aliases for GPIO PA3 pin */
-#define LIDAR_INTR_PORT                                 HAL_GPIOA
-#define LIDAR_INTR_PIN                                  HAL_GPIO_PIN_3
-#define LIDAR_INTR_INIT_STATE                           HAL_GPIO_PIN_SET
-#define LIDAR_INTR_ACTIVE_STATE                         HAL_GPIO_PIN_SET
-#define LIDAR_INTR_INACTIVE_STATE                       HAL_GPIO_PIN_RESET
+#define LIDAR_SYNC_PORT                                 HAL_GPIOA
+#define LIDAR_SYNC_PIN                                  HAL_GPIO_PIN_3
+#define LIDAR_SYNC_INIT_STATE                           HAL_GPIO_PIN_SET
+#define LIDAR_SYNC_ACTIVE_STATE                         HAL_GPIO_PIN_SET
+#define LIDAR_SYNC_INACTIVE_STATE                       HAL_GPIO_PIN_RESET
 
 /* Primary aliases for GPIO PA4 pin */
 #define SPI_CSN_PORT                                    HAL_GPIOA
@@ -53,6 +46,10 @@ extern "C" {
 #define SPI_CSN_INIT_STATE                              HAL_GPIO_PIN_SET
 #define SPI_CSN_ACTIVE_STATE                            HAL_GPIO_PIN_SET
 #define SPI_CSN_INACTIVE_STATE                          HAL_GPIO_PIN_RESET
+
+/* Primary aliases for GPIO PA15 pin */
+#define LIDAR_INTR_PORT                                 HAL_GPIOA
+#define LIDAR_INTR_PIN                                  HAL_GPIO_PIN_15
 
 /* Primary aliases for GPIO PB0 pin */
 #define IMU_INT1_PORT                                   HAL_GPIOB

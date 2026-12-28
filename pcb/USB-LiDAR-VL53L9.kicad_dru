@@ -1,0 +1,14 @@
+(version 1)
+
+(rule "Power minimum track width"
+	(condition "A.hasNetclass('Power')")
+	(constraint track_width (min 0.2mm)))
+
+(rule "Power via size"
+	(condition "A.Type == 'Via' && A.hasNetclass('Power')")
+	(constraint hole_size (min 0.3mm))
+	(constraint via_diameter (min 0.6mm)))
+
+(rule "USB-C connector internal hole clearance"
+	(condition "A.memberOfFootprint('J1') && B.memberOfFootprint('J1')")
+	(constraint hole_clearance (min 0.15mm)))
