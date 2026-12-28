@@ -1,10 +1,19 @@
 # USB-C LiDAR Node (VL53L9)
 
 ![Status](https://img.shields.io/badge/status-Validated-brightgreen?style=for-the-badge)
+[![Launch](https://img.shields.io/badge/launch-January%202027-blue?style=for-the-badge)](https://ponca.io)
+
+## Launching January 2027
+
+**The USB-LiDAR-VL53L9 launches in January 2027.** Visit **[ponca.io](https://ponca.io)** and leave your email address to hear when it goes live.
+
+### Manufacturing partner: NextPCB
+
+I'm partnering up with **[NextPCB](https://www.nextpcb.com)** as the manufacturing partner for this project. They will be helping out on the next hardware build.
 
 > [!IMPORTANT]
 > **v0.2 in progress.** v0.2 is the validation revision before scaling up production. The main planned changes are:
-> - Alternative part selection, so the board can be sourced from LCSC with minimal BOM cost
+> - Alternative part selection, to minimize BOM cost
 > - Board size reduced from 34 × 30 mm to 30 × 30 mm
 > - JST GH expansion connector with trigger input, trigger output and UART
 > - LiDAR sensor placed in the very center of the PCB
@@ -19,7 +28,7 @@
 A compact and low-cost USB device with integrated LiDAR sensor and IMU. This hardware node packages STMicroelectronics' VL53L9 advanced direct Time-of-Flight (dToF) matrix LiDAR with a 6-axis IMU into a plug-and-play USB-C device. Designed for mobile robotics, micro-UAVs, and academic SLAM research. The hardware is designed in KiCad 10.
 
 > [!NOTE]
-> **Want a ready-to-use device?** I'm exploring the possibility of offering fully assembled and tested units. Interested? Star the repository to stay updated!
+> **Want a ready-to-use device?** Sign up at [ponca.io](https://ponca.io) to hear when it launches in January 2027, and star the repository to follow development.
 
 ## Demo
 
@@ -110,7 +119,7 @@ The host controls the board with single ASCII characters, so it can also be driv
 
 ## Mechanical Specs
 
-The PCB measures 34 × 30 mm and has 4×M3 mounting holes on a 20 mm square pitch, fitting small drone frame stacks.
+The v0.2 PCB measures 30 × 30 mm (v0.1: 34 × 30 mm) and has 4×M3 mounting holes on a 20 mm square pitch, fitting small drone frame stacks.
 
 ## Example Projects
 
