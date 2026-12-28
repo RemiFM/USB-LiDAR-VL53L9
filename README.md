@@ -1,15 +1,11 @@
 # USB-C LiDAR Node (VL53L9)
 
 ![Status](https://img.shields.io/badge/status-Validated-brightgreen?style=for-the-badge)
-[![Launch](https://img.shields.io/badge/launch-January%202027-blue?style=for-the-badge)](https://ponca.io)
 
-## Launching January 2027
-
-**The USB-LiDAR-VL53L9 launches in January 2027.** Visit **[ponca.io](https://ponca.io)** and leave your email address to hear when it goes live.
-
-### Manufacturing partner: NextPCB
-
-I'm partnering up with **[NextPCB](https://www.nextpcb.com)** as the manufacturing partner for this project. They will be helping out on the next hardware build.
+<p align="center">
+  <a href="https://ponca.io"><img src="doc/card-launch.webp" alt="USB-LiDAR-VL53L9 is launching in January 2027. Sign up at ponca.io to get an email when it goes live." width="400"></a>
+  <a href="https://www.nextpcb.com"><picture><source media="(prefers-color-scheme: dark)" srcset="doc/card-nextpcb-dark.webp"><img src="doc/card-nextpcb-light.webp" alt="NextPCB is the manufacturing partner, helping out on the next hardware build." width="400"></picture></a>
+</p>
 
 > [!IMPORTANT]
 > **v0.2 in progress.** v0.2 is the validation revision before scaling up production. The main planned changes are:
@@ -21,7 +17,7 @@ I'm partnering up with **[NextPCB](https://www.nextpcb.com)** as the manufacturi
 > - Minimal, 3D-printable enclosure
 
 <p align="center">
-  <img src="doc/render2.png" alt="PCB render" width="40%">
+  <img src="doc/exploded.webp" alt="Exploded render of the v0.2 PCB between the front and back of its enclosure" width="48%">
   <img src="doc/assembly.jpg" alt="Assembled USB-LiDAR-VL53L9 PCB" width="48%">
 </p>
 
