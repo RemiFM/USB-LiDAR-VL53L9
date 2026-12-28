@@ -11,6 +11,10 @@
 > - Better placement for LEDs, more central on the board
 > - Minimal, 3D-printable enclosure
 
+<a href="https://upstar.dev/r/RemiFM/USB-LiDAR-VL53L9"><picture><source media="(prefers-color-scheme: dark)" srcset="https://upstar.dev/badge/RemiFM/USB-LiDAR-VL53L9/rank-card-dark.svg"><img alt="Upstar" src="https://upstar.dev/badge/RemiFM/USB-LiDAR-VL53L9/rank-card.svg" width="250" height="55"></picture></a>
+<a href="https://upstar.dev/r/RemiFM/USB-LiDAR-VL53L9"><picture><source media="(prefers-color-scheme: dark)" srcset="https://upstar.dev/badge/RemiFM/USB-LiDAR-VL53L9/day/cpp-dark.svg"><img alt="Upstar: #5 Riser Of The Day in C &amp; C++, December 1, 2026" src="https://upstar.dev/badge/RemiFM/USB-LiDAR-VL53L9/day/cpp.svg" width="250" height="55"></picture></a>
+<a href="https://upstar.dev/r/RemiFM/USB-LiDAR-VL53L9"><picture><source media="(prefers-color-scheme: dark)" srcset="https://upstar.dev/badge/RemiFM/USB-LiDAR-VL53L9/spotted-card-dark.svg"><img alt="Upstar: Spotted early at 251 stars, November 2026, now 1k" src="https://upstar.dev/badge/RemiFM/USB-LiDAR-VL53L9/spotted-card.svg" width="250" height="55"></picture></a>
+
 <p align="center">
   <img src="doc/exploded.webp" alt="Exploded render of the v0.2 PCB between the front and back of its enclosure" width="48%">
   <img src="doc/assembly.jpg" alt="Assembled USB-LiDAR-VL53L9 PCB" width="48%">
@@ -65,7 +69,7 @@ All signal pins have ESD protection and a 330 Ω series resistor.
 | [`firmware/tools/`](firmware/tools) | `stream_check.py`: command-line check of the USB stream (rates, CRC, saves frames). |
 | [`application/`](application) | Web app (TypeScript, Vite, Three.js): LiDAR and IMU visualization, recording, playback. See [`application/README.md`](application/README.md). |
 | [`application/wasm/`](application/wasm) | ST's LiDAR processing library and the build script compiling it to WebAssembly. |
-| [`doc/`](doc) | Datasheet, images and diagrams used in this README. |
+| [`doc/`](doc) | Images and diagrams used in this README. |
 
 ## Getting Started
 
