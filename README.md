@@ -2,9 +2,7 @@
 
 ![Status](https://img.shields.io/badge/status-Validated-brightgreen?style=for-the-badge)
 
-<a href="https://ponca.io"><picture><source media="(max-width: 600px)" srcset="doc/card-launch-phone.webp"><img src="doc/card-launch.webp" alt="USB-LiDAR-VL53L9 launches in January 2027. Sign up at ponca.io to get an email when it goes live." width="100%"></picture></a>
-
-<a href="https://www.nextpcb.com"><picture><source media="(max-width: 600px)" srcset="doc/card-nextpcb-phone.webp"><img src="doc/card-nextpcb.webp" alt="NextPCB is the manufacturing partner, helping out on the next hardware build." width="100%"></picture></a>
+<a href="https://ponca.io"><picture><source media="(max-width: 600px)" srcset="doc/launch-narrow.webp" width="100%"><img src="doc/launch-wide.webp" alt="USB-LiDAR-VL53L9 launches in January 2027. Sign up at ponca.io to get an email when it goes live." width="59.9%"></picture></a><a href="https://www.nextpcb.com"><picture><source media="(max-width: 600px)" srcset="doc/nextpcb-narrow.webp" width="100%"><img src="doc/nextpcb-wide.webp" alt="NextPCB is the manufacturing partner, helping out on the next hardware build." width="39.9%"></picture></a>
 
 > [!IMPORTANT]
 > **v0.2 in progress.** v0.2 is the validation revision before scaling up production. The main planned changes are:
