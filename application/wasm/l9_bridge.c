@@ -1,7 +1,8 @@
 /*
  * WebAssembly bridge to ST's VL53L9 transform library (vendor/vl53l9-transform-c).
  * One pipeline turns a raw frame into per-zone X, Y, Z (mm) + confidence, a filter
- * status and a reflectance estimate, using the connected sensor's own calibration.
+ * status, a reflectance estimate and the two IR images (returned signal and ambient),
+ * using the connected sensor's own calibration.
  *
  * Adapted from VL53L9-UNO-Q-LiDAR dashboard/transform_bridge.c (MIT, Remi De Coster).
  * The ST library itself is under SLA0111 (see the LICENSE.txt files under vendor/).
@@ -17,6 +18,7 @@
 #define ZONES     (54u * 42u)
 #define RAW_SIZE  14842u
 #define CALIB_SIZE 2332u
+#define STREAMS   6u   /* raw input + 5 outputs */
 
 _Static_assert(sizeof(vl53l9_metadata_t) == 100, "ST metadata ABI mismatch");
 _Static_assert(offsetof(vl53l9_metadata_t, frame_width) == 52, "ST metadata layout mismatch");
@@ -89,7 +91,9 @@ EXPORT(l9_create) void *l9_create(const unsigned char *calibration, unsigned len
       caps(b->transform, "raw", "3DMD", RAW_SIZE, 1) ||
       caps(b->transform, "depth", "ZAPC", 54, 42) ||
       caps(b->transform, "status", "CU32", 54, 42) ||
-      caps(b->transform, "reflectance", "RF32", 54, 42)) goto fail;
+      caps(b->transform, "reflectance", "RF32", 54, 42) ||
+      caps(b->transform, "amplitude", "AF32", 54, 42) ||
+      caps(b->transform, "ambient", "IF32", 54, 42)) goto fail;
   if (transform_set_control(b->transform, "calib-buffer", (value_t){.val.v_ptr = b->calibration, .tid = VTID_POINTER}) ||
       transform_set_control(b->transform, "cover-glass", (value_t){.val.v_bool = false, .tid = VTID_BOOL}) ||
       transform_set_control(b->transform, "bypass-tnr-algo", (value_t){.val.v_bool = !temporal, .tid = VTID_BOOL}) ||
@@ -101,28 +105,33 @@ fail:
 }
 
 /* xyzc: ZONES x {x, y, z, confidence} float (mm); status: ZONES uint32 (0 = valid);
- * reflectance: ZONES float. Returns 0 on success. */
+ * reflectance: ZONES float; amplitude, ambient: ZONES float, photon rates of the returned
+ * IR signal and of the background IR, also set where depth is invalid. Returns 0 on success. */
 EXPORT(l9_process) int l9_process(void *handle, const unsigned char *raw, unsigned length,
-                                  float *xyzc, unsigned *status, float *reflectance)
+                                  float *xyzc, unsigned *status, float *reflectance,
+                                  float *amplitude, float *ambient)
 {
   bridge_t *b = handle;
-  if (!b || !raw || length != RAW_SIZE || !xyzc || !status || !reflectance) return -1;
+  if (!b || !raw || length != RAW_SIZE || !xyzc || !status || !reflectance ||
+      !amplitude || !ambient) return -1;
   int validation = l9_validate_frame(raw, length);
   if (validation) return validation;
-  memory_t m[4] = {
+  memory_t m[STREAMS] = {
     {.data = (unsigned char *)raw, .size = RAW_SIZE, .maxsize = RAW_SIZE},
     {.data = (unsigned char *)xyzc, .size = ZONES * 16, .maxsize = ZONES * 16},
     {.data = (unsigned char *)status, .size = ZONES * 4, .maxsize = ZONES * 4},
     {.data = (unsigned char *)reflectance, .size = ZONES * 4, .maxsize = ZONES * 4},
+    {.data = (unsigned char *)amplitude, .size = ZONES * 4, .maxsize = ZONES * 4},
+    {.data = (unsigned char *)ambient, .size = ZONES * 4, .maxsize = ZONES * 4},
   };
-  memories_t mm[4];
-  stream_buffer_t sb[4];
-  const char *names[] = {"raw", "depth", "status", "reflectance"};
-  for (unsigned i = 0; i < 4; i++)
+  memories_t mm[STREAMS];
+  stream_buffer_t sb[STREAMS];
+  const char *names[STREAMS] = {"raw", "depth", "status", "reflectance", "amplitude", "ambient"};
+  for (unsigned i = 0; i < STREAMS; i++)
   {
     mm[i] = (memories_t){.items = &m[i], .size = 1, .capacity = 1, .item_size = sizeof(memory_t)};
     sb[i] = (stream_buffer_t){.name = names[i], .buffer = {.memories = &mm[i]}};
   }
-  stream_buffers_t streams = {.items = sb, .size = 4, .capacity = 4, .item_size = sizeof(stream_buffer_t)};
+  stream_buffers_t streams = {.items = sb, .size = STREAMS, .capacity = STREAMS, .item_size = sizeof(stream_buffer_t)};
   return transform_process_stream(b->transform, &streams);
 }

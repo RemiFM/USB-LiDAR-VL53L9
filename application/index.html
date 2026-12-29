@@ -59,12 +59,19 @@
           </div>
         </div>
         <div class="flex flex-wrap items-center gap-x-4 gap-y-2 mt-2 text-sm">
-          <label class="flex items-center gap-1">Colour
+          <label id="lbl-color" class="flex items-center gap-1">Colour
             <select id="sel-color" class="btn btn-sm">
               <option value="depth">depth</option>
               <option value="reflectance">reflectance</option>
             </select>
           </label>
+          <span class="flex items-center gap-1" data-only="depth">
+            <button id="btn-ir" class="btn btn-sm btn-toggle" aria-pressed="false" title="Show the infrared image instead of depth (same 54 × 42 zones)">IR view</button>
+            <select id="sel-ir" class="btn btn-sm hidden" aria-label="IR image" title="signal: the sensor's own IR light reflected back (log scale); ambient: background IR such as sunlight, mostly black indoors">
+              <option value="signal">signal</option>
+              <option value="ambient">ambient</option>
+            </select>
+          </span>
           <label class="flex items-center gap-1" title="Hide everything further away than this; the depth colour scale then runs from 0 to this distance">Max range
             <select id="sel-range" class="btn btn-sm">
               <option value="0">none</option>

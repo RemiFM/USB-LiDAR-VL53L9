@@ -26,7 +26,7 @@ import { DeviceConsole } from './ui/console';
 import { DepthMapView } from './ui/lidar/depthMap';
 import { TopView } from './ui/lidar/topView';
 import { PointCloudView } from './ui/lidar/pointCloud';
-import type { ColorMode, LidarViewSettings } from './ui/lidar/common';
+import type { ColorMode, IrSource, LidarViewSettings } from './ui/lidar/common';
 
 // ---------------------------------------------------------------- DOM helpers
 function $<T extends HTMLElement = HTMLElement>(id: string): T {
@@ -57,6 +57,9 @@ const ui = {
   lidarSummary: $('lidar-summary'),
   lidarOverlay: $('lidar-overlay'),
   color: $<HTMLSelectElement>('sel-color'),
+  colorLabel: $('lbl-color'),
+  ir: $<HTMLButtonElement>('btn-ir'),
+  irSource: $<HTMLSelectElement>('sel-ir'),
   range: $<HTMLSelectElement>('sel-range'),
   temporal: $<HTMLInputElement>('chk-temporal'),
   level: $<HTMLInputElement>('chk-level'),
@@ -76,7 +79,8 @@ const ui = {
 // ---------------------------------------------------------------- settings (per browser)
 const SETTINGS_KEY = 'usb-lidar-imu:lidar-view';
 const settings: LidarViewSettings & { tab: string; temporal: boolean; level: boolean } = {
-  tab: 'depth', colorMode: 'depth', maxRangeMm: 0, mirrorH: false, mirrorV: false, smooth: true, temporal: false, level: false,
+  tab: 'depth', colorMode: 'depth', maxRangeMm: 0, mirrorH: false, mirrorV: false, smooth: true,
+  ir: false, irSource: 'signal', temporal: false, level: false,
 };
 try {
   Object.assign(settings, JSON.parse(localStorage.getItem(SETTINGS_KEY) ?? '{}'));
@@ -391,6 +395,7 @@ function showLidarTab(name: string): void {
     el.classList.toggle('hidden', el.dataset.only !== name);
   }
   cloudView.active = name === 'cloud';
+  refreshIr();
   for (const v of [depthView, topView, cloudView]) v.invalidate();
   saveSettings();
 }
@@ -398,9 +403,23 @@ for (const t of document.querySelectorAll<HTMLButtonElement>('[data-lidar-tab]')
   t.addEventListener('click', () => showLidarTab(t.dataset.lidarTab ?? 'depth'));
 }
 
+// IR view: replaces the depth map's colours, so the Colour choice is hidden with it.
+function refreshIr(): void {
+  ui.ir.classList.toggle('btn-on', settings.ir);
+  ui.ir.setAttribute('aria-pressed', String(settings.ir));
+  ui.irSource.classList.toggle('hidden', !settings.ir);
+  ui.colorLabel.classList.toggle('hidden', settings.ir && settings.tab === 'depth');
+}
+ui.ir.addEventListener('click', () => {
+  settings.ir = !settings.ir;
+  refreshIr();
+  viewSettingsChanged();
+});
+
 // LiDAR view settings.
 ui.color.value = settings.colorMode;
 ui.range.value = String(settings.maxRangeMm);
+ui.irSource.value = settings.irSource;
 refreshMirrors();
 ui.temporal.checked = settings.temporal;
 ui.smooth.checked = settings.smooth;
@@ -409,11 +428,13 @@ cloudView.setLevel(settings.level);
 function viewSettingsChanged(): void {
   settings.colorMode = ui.color.value as ColorMode;
   settings.maxRangeMm = Number(ui.range.value);
+  settings.irSource = ui.irSource.value as IrSource;
   for (const v of [depthView, topView, cloudView]) v.invalidate();
   saveSettings();
 }
 ui.color.addEventListener('change', viewSettingsChanged);
 ui.range.addEventListener('change', viewSettingsChanged);
+ui.irSource.addEventListener('change', viewSettingsChanged);
 function refreshMirrors(): void {
   for (const [b, on] of [[ui.mirrorH, settings.mirrorH], [ui.mirrorV, settings.mirrorV]] as const) {
     b.classList.toggle('btn-on', on);

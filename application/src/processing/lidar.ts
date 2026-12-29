@@ -26,6 +26,10 @@ export interface LidarFrame {
   depth: Float32Array;   // ZONES
   /** ST reflectance estimate (relative), NaN when invalid. */
   reflectance: Float32Array;
+  /** Returned IR signal (ST amplitude, photon rate), also set where depth is invalid. */
+  amplitude: Float32Array;
+  /** Background IR light (photon rate), also set where depth is invalid. */
+  ambient: Float32Array;
   /** ST filter status per zone: 0 = valid. */
   status: Uint32Array;
   validCount: number;
@@ -42,7 +46,8 @@ interface Exports {
   l9_free(ptr: number): void;
   l9_create(cal: number, len: number, temporal: number): number;
   l9_destroy(handle: number): void;
-  l9_process(handle: number, raw: number, len: number, xyzc: number, status: number, refl: number): number;
+  l9_process(handle: number, raw: number, len: number, xyzc: number, status: number, refl: number,
+    amplitude: number, ambient: number): number;
 }
 
 export class LidarProcessor {
@@ -55,6 +60,8 @@ export class LidarProcessor {
   private readonly pXyzc: number;
   private readonly pStatus: number;
   private readonly pRefl: number;
+  private readonly pAmpl: number;
+  private readonly pAmbient: number;
 
   /** Image mirroring on top of the PCB orientation (see mounting.ts). */
   mirrorH = false;
@@ -66,6 +73,8 @@ export class LidarProcessor {
     this.pXyzc = e.l9_alloc(ZONES * 16);
     this.pStatus = e.l9_alloc(ZONES * 4);
     this.pRefl = e.l9_alloc(ZONES * 4);
+    this.pAmpl = e.l9_alloc(ZONES * 4);
+    this.pAmbient = e.l9_alloc(ZONES * 4);
   }
 
   static async load(): Promise<LidarProcessor> {
@@ -111,7 +120,8 @@ export class LidarProcessor {
     const t0 = performance.now();
     const mem = this.e.memory.buffer;
     new Uint8Array(mem, this.pRaw, RAW_SIZE).set(f.raw);
-    const rc = this.e.l9_process(this.handle, this.pRaw, RAW_SIZE, this.pXyzc, this.pStatus, this.pRefl);
+    const rc = this.e.l9_process(this.handle, this.pRaw, RAW_SIZE, this.pXyzc, this.pStatus, this.pRefl,
+      this.pAmpl, this.pAmbient);
     if (rc !== 0) {
       this.recreate();
       throw new Error(`ST transform failed (${rc})`);
@@ -120,6 +130,8 @@ export class LidarProcessor {
     const xyzc = new Float32Array(buf, this.pXyzc, ZONES * 4);
     const status = new Uint32Array(buf, this.pStatus, ZONES).slice();
     const refl = new Float32Array(buf, this.pRefl, ZONES);
+    const amplitude = new Float32Array(buf, this.pAmpl, ZONES).slice();
+    const ambient = new Float32Array(buf, this.pAmbient, ZONES).slice();
 
     const board = new Float32Array(ZONES * 3);
     const depth = new Float32Array(ZONES).fill(NaN);
@@ -141,7 +153,7 @@ export class LidarProcessor {
     return {
       frame: f.frame,
       tMs: f.tUs / 1000,
-      board, depth, reflectance, status,
+      board, depth, reflectance, amplitude, ambient, status,
       validCount: valid.length,
       minMm: valid[0] ?? NaN,
       medianMm: valid[valid.length >> 1] ?? NaN,
