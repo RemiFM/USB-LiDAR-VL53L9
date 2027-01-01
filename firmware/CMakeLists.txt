@@ -26,6 +26,8 @@ target_sources(${CMAKE_PROJECT_NAME} PRIVATE
   app/proto_tx.c
   app/crc32.c
   app/timebase.c
+  app/update.c
+  app/update_flash.c
   # TinyUSB: core, device stack, CDC class, STM32 FSDEV port
   vendor/tinyusb/tusb.c
   vendor/tinyusb/common/tusb_fifo.c

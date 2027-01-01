@@ -16,6 +16,7 @@
   */
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
+#include "update.h"
 
 /* Private typedef -----------------------------------------------------------*/
 /* Private define ------------------------------------------------------------*/
@@ -29,6 +30,9 @@
   */
 int main(void)
 {
+  /* A new firmware that keeps failing makes way for the old one (see app/update.h). */
+  update_boot_check();
+
   /** System Init: this code placed in targets folder initializes your system.
     * It calls the initialization (and sets the initial configuration) of the peripherals.
     * You can use STM32CubeMX to generate and call this code or not in this project.
