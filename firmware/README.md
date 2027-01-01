@@ -46,6 +46,14 @@ python3 tools/make_update.py build/debug_GCC_STM32C552KEU6/USB-LiDAR-VL53L9-STM3
 **First firmware on an empty chip, or a board that doesn't start at all**: the chip has its own USB bootloader (DFU), which [STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html) can use.
 
 - An empty chip starts it by itself when the board is plugged in.
+  Flash the `.elf` (the update file is for boards that already run 0.4.0), then unplug and replug the board:
+
+  ```bash
+  STM32_Programmer_CLI -c port=USB1 -w build/debug_GCC_STM32C552KEU6/USB-LiDAR-VL53L9-STM32C552KEU6.elf -v
+  ```
+
+  Keep the cable in until this is finished. If it stops halfway, run it again before unplugging: a partly written chip no longer counts as empty, so after a replug it may need the ST-Link.
+- A board with firmware older than 0.4.0 doesn't start it, so it needs the ST-Link once.
 - On a v0.2 board, connect test point TP1 (BOOT0) to TP2 (3.3 V) while plugging in USB. This works once firmware 0.4.0 or later has run, because new chips ignore that pin. `boot_pin=1` in the device info shows that it is set.
 
 ## Check that it works
