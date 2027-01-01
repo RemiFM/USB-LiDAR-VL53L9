@@ -30,6 +30,24 @@ STM32_Programmer_CLI -c port=SWD freq=4000 \
 
 `STM32_Programmer_CLI` is part of STM32CubeProgrammer (also installed by the VS Code extension under `~/.local/share/stm32cube/bundles/programmer/`).
 
+## Update over USB
+
+From version 0.4.0 the firmware can be replaced over the board's own USB port, without an ST-Link. Make the update file from a build:
+
+```bash
+python3 tools/make_update.py build/debug_GCC_STM32C552KEU6/USB-LiDAR-VL53L9-STM32C552KEU6.elf
+```
+
+- The new firmware is written to the half of the flash that is not in use, and the board only switches to it after checking the whole file. Unplugging the board halfway leaves the old firmware running.
+- The new firmware is on trial until a host sends it something. If that doesn't happen in three starts, or if it hangs, the board goes back to the old firmware.
+- The steps are in [`app/protocol.h`](app/protocol.h). `tests/run.sh` tests them on a computer, with the power failing at every possible moment.
+- The firmware must fit in 248 KB.
+
+**First firmware on an empty chip, or a board that doesn't start at all**: the chip has its own USB bootloader (DFU), which [STM32CubeProgrammer](https://www.st.com/en/development-tools/stm32cubeprog.html) can use.
+
+- An empty chip starts it by itself when the board is plugged in.
+- On a v0.2 board, connect test point TP1 (BOOT0) to TP2 (3.3 V) while plugging in USB. This works once firmware 0.4.0 or later has run, because new chips ignore that pin. `boot_pin=1` in the device info shows that it is set.
+
 ## Check that it works
 
 After flashing, disconnect the debugger and replug the board's USB:
@@ -66,10 +84,13 @@ The host sends single ASCII characters (also works from a serial terminal, but t
 | `app/lidar_bus.c`, `app/soft_i2c.c` | I3C bring-up (12 MHz) with bit-banged I²C as fallback. |
 | `app/vl53l9_platform.c` | Platform layer for ST's VL53L9 driver. |
 | `app/imu*.c` | IMU detection (WHO_AM_I) and one backend per supported part. |
+| `app/update.c`, `app/update_flash.c` | Firmware update over USB. |
 | `app/usb_app.c`, `app/usb_descriptors.c` | TinyUSB setup and USB descriptors (serial number = chip unique ID). |
 | `vendor/` | TinyUSB, ST VL53L9 driver, ST IMU drivers (submodules), HAL I3C patch. |
 | `generated/`, `cmake/`, `stm32c5xx_*`, `user_modifiable/` | STM32CubeMX2 output and ST packages. |
 | `tools/stream_check.py` | USB stream checker. |
+| `tools/make_update.py` | Makes an update file from a build. |
+| `tests/` | Update tests that run on a computer. |
 
 ## Notes
 

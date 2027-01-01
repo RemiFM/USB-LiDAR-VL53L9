@@ -14,7 +14,8 @@
   *   20+n   4     crc32     CRC-32 (zlib) over bytes 0 .. 20+n-1
   *
   * Host -> device: single ASCII command bytes (CMD_* below), so a terminal can
-  * still drive the device by hand.
+  * still drive the device by hand. Only a firmware update also sends packets, in the
+  * same format (seq and t_us are ignored): see "firmware update" below.
   */
 #ifndef PROTOCOL_H
 #define PROTOCOL_H
@@ -37,7 +38,52 @@ enum
   PKT_IMU         = 0x10, /* proto_imu_t, one per IMU sample (120 Hz) while IMU stream is on */
   PKT_LIDAR_FRAME = 0x20, /* proto_lidar_frame_t + raw frame bytes */
   PKT_LIDAR_CALIB = 0x21, /* sensor calibration blob (2332 bytes), on CMD_CALIB */
+  PKT_UPDATE_STATUS = 0x30, /* proto_update_status_t, answers every PKT_UPDATE_* */
+
+  /* Host -> device */
+  PKT_UPDATE_BEGIN  = 0x40, /* u32 file size */
+  PKT_UPDATE_DATA   = 0x41, /* u32 offset + the next PROTO_UPDATE_CHUNK bytes (the last one: what is left) */
+  PKT_UPDATE_FINISH = 0x42, /* empty: check the file, switch to it and restart */
+  PKT_UPDATE_CANCEL = 0x43, /* empty */
 };
+
+/* ------------------------------------------------------------------ firmware update
+   Only if PKT_INFO has "update=1": older firmware takes the bytes for commands.
+   1. CMD_ALL_OFF, then BEGIN. 2. DATA from status.next until next == size. 3. FINISH.
+   Send one packet, wait for its status, and send it again after 3 s without one: that is
+   safe for every step. After UPDATE_RESTARTING the board leaves USB and comes back.
+   Send CMD_INFO within a minute then: it shows the new version, and firmware that no
+   host talks to in three starts is replaced by the old one.
+   A file is made by tools/make_update.py: the image plus its CRC-32. */
+#define PROTO_UPDATE_CHUNK      1024U
+#define PROTO_UPDATE_MAX_IMAGE  0x3E000U
+
+enum
+{
+  UPDATE_IDLE = 0,
+  UPDATE_RECEIVING = 1,
+  UPDATE_RESTARTING = 2,
+};
+
+enum
+{
+  UPDATE_OK = 0,
+  UPDATE_ERR_SIZE = 1,        /* too large or too small */
+  UPDATE_ERR_ORDER = 2,       /* DATA or FINISH without BEGIN, or FINISH too early */
+  UPDATE_ERR_FLASH = 3,       /* writing failed */
+  UPDATE_ERR_CRC = 4,         /* the file is damaged */
+  UPDATE_ERR_IMAGE = 5,       /* not firmware for this board */
+  UPDATE_ERR_UNSUPPORTED = 6, /* this chip cannot be updated this way */
+};
+
+typedef struct __attribute__((packed))
+{
+  uint8_t  state;         /* UPDATE_IDLE.. */
+  uint8_t  error;         /* UPDATE_ERR_* of the packet that this answers */
+  uint16_t chunk;         /* PROTO_UPDATE_CHUNK */
+  uint32_t next;          /* offset of the DATA to send next */
+  uint32_t size;          /* file size from BEGIN */
+} proto_update_status_t;  /* 12 bytes */
 
 /* ------------------------------------------------------------------ payloads */
 typedef struct __attribute__((packed))
@@ -109,5 +155,6 @@ enum
 _Static_assert(sizeof(proto_imu_t) == 32, "proto_imu_t layout");
 _Static_assert(sizeof(proto_lidar_frame_t) == 12, "proto_lidar_frame_t layout");
 _Static_assert(sizeof(proto_status_t) == 36, "proto_status_t layout");
+_Static_assert(sizeof(proto_update_status_t) == 12, "proto_update_status_t layout");
 
 #endif /* PROTOCOL_H */

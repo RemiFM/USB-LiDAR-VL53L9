@@ -26,7 +26,8 @@ STACK_SIZE = 0x2000;
 
 MEMORY
 {
-  ROM (rx) : org = 0x8000000, len = 0x80000
+  /* One of the two 256 KB banks, without its last page (app/update.c). */
+  ROM (rx) : org = 0x8000000, len = 0x3E000
   RAM (xrw) : org = 0x20000000, len = 0x20000
 }
 
@@ -36,6 +37,8 @@ SECTIONS
   {
     . = ALIGN(8);
     KEEP(*(.vectors));
+    . = ALIGN(8);
+    KEEP(*(.fwinfo));   /* name and version, read from update files */
     . = ALIGN(8);
   } > ROM
 

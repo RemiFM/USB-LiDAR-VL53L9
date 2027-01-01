@@ -15,12 +15,13 @@
 #include "protocol.h"
 #include "proto_tx.h"
 #include "timebase.h"
+#include "update.h"
+#include "update_flash.h"
 #include "usb_app.h"
 #include "stm32_hal.h"
 #include "mx_gpio_default.h"
 #include "tusb.h"
 
-#define FIRMWARE_VERSION   "0.3.0"
 #define STATUS_PERIOD_US   1000000U
 #define IMU_POLL_US        1000U
 
@@ -29,6 +30,7 @@ static bool imu_streaming;
 static uint32_t imu_sample;
 static uint64_t last_imu_poll_us;
 static uint64_t last_status_us;
+static bool boot_pin;
 
 /* LED */
 enum { LED_HEARTBEAT = 0, LED_MANUAL_OFF = 1, LED_MANUAL_ON = 2 };
@@ -98,6 +100,9 @@ static void send_info(void)
   char buf[PROTO_SMALL_MAX_PAYLOAD];
   int n = snprintf(buf, sizeof(buf),
     "firmware=" FIRMWARE_VERSION "\n"
+    "board=" UPDATE_BOARD "\n"
+    "update=%u\n"
+    "boot_pin=%u\n"
     "protocol=%u\n"
     "serial=%s\n"
     "imu=%s\n"
@@ -112,6 +117,7 @@ static void send_info(void)
     "lidar_raw_size=%u\n"
     "lidar_calib_size=%u\n"
     "lidar_last_error=%ld (%s)\n",
+    update_flash_usable() ? 1U : 0U, boot_pin ? 1U : 0U,
     PROTO_VERSION, usb_serial_number(),
     imu_name(), imu_whoami(),
     lidar_state_name(g_lidar.state), (unsigned long)g_lidar.device_id, g_lidar.patch_revision,
@@ -161,6 +167,10 @@ static void send_calibration(void)
 
 static void handle_command(uint8_t c)
 {
+  if (update_active() && (c == CMD_IMU_ON || c == CMD_LIDAR_ON))
+  {
+    return;   /* no streaming during a firmware update */
+  }
   switch (c)
   {
     case CMD_INFO:         send_info(); break;
@@ -221,6 +231,11 @@ static void service_imu(uint64_t now)
   }
 }
 
+void update_send_status(const void *status, uint32_t len)
+{
+  (void)proto_tx_send(PKT_UPDATE_STATUS, status, len, time_us());
+}
+
 /* ------------------------------------------------------------------ public */
 
 void app_background(void)
@@ -232,6 +247,7 @@ void app_background(void)
   }
   busy = true;
 
+  update_watchdog();
   tud_task();
 
   bool now_connected = tud_cdc_connected();
@@ -246,15 +262,22 @@ void app_background(void)
     /* Host gone: stop streaming so the next session starts clean. */
     imu_streaming = false;
     lidar_req = LIDAR_REQ_OFF;
+    update_host_gone();
     proto_tx_reset();
   }
   connected = now_connected;
 
   if (connected)
   {
-    while (tud_cdc_available())
+    /* A complete update packet is handled in app_loop(); the host waits for its answer. */
+    while (!update_busy() && tud_cdc_available())
     {
-      handle_command((uint8_t)tud_cdc_read_char());
+      uint8_t c = (uint8_t)tud_cdc_read_char();
+      update_host_seen();
+      if (!update_receive(c, HAL_GetTick()))
+      {
+        handle_command(c);
+      }
     }
     uint64_t now = time_us();
     service_imu(now);
@@ -284,6 +307,7 @@ void app_init(void)
     }
   }
 
+  boot_pin = update_flash_enable_boot_pin();
   (void)imu_init();
   (void)lidar_init();   /* takes ~0.5 s; USB keeps running through app_background() */
 }
@@ -291,6 +315,22 @@ void app_init(void)
 void app_loop(void)
 {
   app_background();
+
+  if (update_active())
+  {
+    imu_streaming = false;
+    if (g_lidar.state == LIDAR_STATE_STREAMING)
+    {
+      lidar_req = LIDAR_REQ_OFF;
+    }
+  }
+  if (update_task())
+  {
+    app_wait_ms(100U);   /* the answer goes out first */
+    tud_disconnect();
+    HAL_Delay(50U);
+    update_restart();
+  }
 
   if (req_imu_reinit)
   {
